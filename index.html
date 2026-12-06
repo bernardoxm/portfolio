@@ -94,12 +94,23 @@ h3{margin:0;font-size:20px;line-height:1.25}p{margin:0}a{color:inherit}
 .wl-li{display:flex;align-items:center;gap:10px;background:#14141D;border-radius:14px;padding:10px}.wl-li i{width:28px;height:28px;border-radius:50%;background:#262632}.wl-li span{flex:1;display:flex;flex-direction:column;gap:5px}.wl-li span u{height:7px;border-radius:4px;background:#2A2A36;text-decoration:none}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:64px;text-align:left}.stat{padding:24px}.stat .n{font:400 clamp(40px,4.4vw,60px)/1 'Archivo Black',sans-serif}.stat .n small{color:var(--vi2);font-size:.6em}.stat p{color:var(--mut);margin-top:10px;font-size:15px}
 @media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.float{display:none}}
+.tb{position:absolute;z-index:2}.tb>span{display:grid;place-items:center;width:var(--s);height:var(--s);padding:8px;border-radius:50%;text-align:center;color:#fff;font:700 calc(var(--s)*.16)/1.1 Inter,sans-serif;letter-spacing:-.01em;cursor:default;user-select:none;
+background:radial-gradient(circle at 30% 24%,rgba(255,255,255,.6),rgba(255,255,255,.08) 28%,transparent 55%),radial-gradient(circle at 50% 65%,color-mix(in srgb,var(--c) 70%,transparent),color-mix(in srgb,var(--c) 18%,#07070B) 78%);
+border:1px solid color-mix(in srgb,var(--c) 55%,rgba(255,255,255,.25));box-shadow:0 24px 50px -12px color-mix(in srgb,var(--c) 65%,transparent),inset 0 -10px 22px rgba(0,0,0,.35),inset 0 2px 6px rgba(255,255,255,.25);text-shadow:0 1px 6px rgba(0,0,0,.45);transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .3s;will-change:transform}
+.tb>span:hover{box-shadow:0 24px 60px -6px var(--c),inset 0 -10px 22px rgba(0,0,0,.35),inset 0 2px 6px rgba(255,255,255,.3)}
+.tb>span.pop{animation:pop .5s ease}@keyframes pop{40%{scale:1.25}70%{scale:.92}}
+@media (max-width:760px){.hero .tb{display:none}}
 </style>
 <header class="hero" id="top">
 <div class="glow"></div>
-<span class="orb fl" aria-hidden="true" style="position:absolute;left:5%;top:140px;width:92px;height:92px"></span>
-<span class="orb r fl2" aria-hidden="true" style="position:absolute;right:7%;top:80px;width:60px;height:60px"></span>
-<span class="orb v fl3" aria-hidden="true" style="position:absolute;right:12%;top:560px;width:44px;height:44px"></span>
+<span class="tb fl" style="left:3.5%;top:110px"><span style="--c:#3B82F6;--s:104px">Flutter</span></span>
+<span class="tb fl2" style="left:12%;top:330px"><span style="--c:#0EA5E9;--s:72px">Dart</span></span>
+<span class="tb fl3" style="left:3%;top:560px"><span style="--c:#F59E0B;--s:80px">Firebase</span></span>
+<span class="tb fl2" style="right:4%;top:90px"><span style="--c:#F97316;--s:92px">Amazon Bedrock</span></span>
+<span class="tb fl" style="right:12.5%;top:310px"><span style="--c:#8B5CF6;--s:78px">C# .NET</span></span>
+<span class="tb fl3" style="right:3%;top:540px"><span style="--c:#14B8A6;--s:74px">Riverpod</span></span>
+<span class="tb fl" style="left:9%;top:820px"><span style="--c:#6366F1;--s:66px">BLoC</span></span>
+<span class="tb fl2" style="right:9%;top:820px"><span style="--c:#22C55E;--s:70px">Node.js</span></span>
 <div class="wrap">
 <span class="pill"><span style="width:8px;height:8px;border-radius:50%;background:var(--gr);box-shadow:0 0 10px var(--gr)"></span><span data-l=pt>Disponível · remoto, híbrido, BH ou São Paulo</span><span data-l=en>Available · remote, hybrid, BH or São Paulo</span></span>
 <h1 id="heroName" aria-label="Bernardo Melo">Bernardo<br>Melo</h1>
@@ -877,8 +888,10 @@ input[type=range]{width:100%;accent-color:var(--vi)}input[type=color]{width:44px
 <div class="wrap">
 <div class="cta rv">
 <span class="node"></span>
-<span class="orb fl" aria-hidden="true" style="position:absolute;left:6%;bottom:40px;width:84px;height:84px"></span>
-<span class="orb r fl2" aria-hidden="true" style="position:absolute;right:8%;top:48px;width:56px;height:56px"></span>
+<span class="tb fl" style="left:5%;bottom:44px"><span style="--c:#3B82F6;--s:92px">Flutter</span></span>
+<span class="tb fl2" style="right:6%;top:44px"><span style="--c:#F97316;--s:80px">Amazon Bedrock</span></span>
+<span class="tb fl3 side" style="right:12%;bottom:60px"><span style="--c:#0EA5E9;--s:60px">Dart</span></span>
+<span class="tb fl3 side" style="left:13%;top:60px"><span style="--c:#8B5CF6;--s:58px">.NET</span></span>
 <h2><span data-l=pt>Vamos<br>conversar?</span><span data-l=en>Let's<br>talk</span></h2>
 <p style="max-width:560px;color:#DDD6FE;font-size:18px"><span data-l=pt>Disponível para remoto, híbrido ou presencial em Belo Horizonte, ou mudança para São Paulo.</span><span data-l=en>Open to remote, hybrid or on-site roles in Belo Horizonte, or relocation to São Paulo.</span></p>
 <div class="lk">
@@ -1233,6 +1246,15 @@ $('#rvRun').addEventListener('click',async()=>{if(rvBusy)return;rvBusy=true;cons
 
 /* contato */
 $('#copyMail').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('bernardomelofacu@gmail.com');b.textContent=lang==='pt'?'Copiado ✓':'Copied ✓'}catch(err){b.textContent='bernardomelofacu@gmail.com'}});
+
+/* bolhas de tecnologia: fogem do cursor, pulam ao toque */
+const tbs=$$('.tb>span');let mxy=null,tbRaf=0;
+const tbTick=()=>{tbRaf=0;tbs.forEach(b=>{if(!mxy){b.style.transform='';return}const r=b.getBoundingClientRect();if(!r.width)return;
+  const cx=r.left+r.width/2-(parseFloat(b.dataset.tx)||0),cy=r.top+r.height/2-(parseFloat(b.dataset.ty)||0),dx=cx-mxy[0],dy=cy-mxy[1],d=Math.hypot(dx,dy)||1,R=r.width/2+150;
+  let tx=0,ty=0;if(d<R){const k=(R-d)/R*60;tx=dx/d*k;ty=dy/d*k}b.dataset.tx=tx;b.dataset.ty=ty;b.style.transform=`translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px)`})};
+if(!RM){addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mxy=[e.clientX,e.clientY];if(!tbRaf)tbRaf=requestAnimationFrame(tbTick)},{passive:true});
+  document.addEventListener('pointerleave',()=>{mxy=null;if(!tbRaf)tbRaf=requestAnimationFrame(tbTick)});}
+tbs.forEach(b=>b.addEventListener('click',()=>{b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}));
 
 /* idioma */
 const setLang=l=>{lang=l;root.classList.remove('pt','en');root.classList.add(l);root.lang=l==='pt'?'pt-BR':'en';
