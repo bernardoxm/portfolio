@@ -1,39 +1,1248 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR" class="pt">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-   <base href="/portfolio/">
-    <script src="main.dart.js" defer></script>
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="portfolio">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>portfolio</title>
-  <link rel="manifest" href="manifest.json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernardo Melo — Portfólio</title>
+<meta name="description" content="Bernardo Melo — Engenheiro de Software Mobile (Flutter &amp; Dart) e IA Generativa com Amazon Bedrock. Portfólio interativo em português e inglês.">
+<meta property="og:title" content="Bernardo Melo — Portfólio">
+<meta property="og:description" content="Flutter, white label com +200 apps, Server-Driven UI e agentes de IA. Mexa no Lab Flutter.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07070B">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister())).catch(()=>{});if(window.caches)caches.keys().then(k=>k.forEach(n=>caches.delete(n))).catch(()=>{})}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE: confiante, técnico, noturno — um engenheiro mostrando o motor, não só a carroceria
+   IDEA: um app Flutter aberto — telas, camadas e fluxos de dados ligados por um fio de luz que segue a rolagem
+   PICTURE: celular que troca de marca sozinho (white label) + demos que o visitante mexe
+   COLOUR/TYPE: preto-azulado, violeta #7C3AED/#A78BFA, verde de status; Archivo Black + Inter + JetBrains Mono
+   LAYOUT: faixas largas, cabeçalhos alternando posição para o fio ziguezaguear, demos no centro */
+:root{color-scheme:dark;--bg:#07070B;--bg2:#0E0E16;--card:rgba(255,255,255,.035);--line:rgba(255,255,255,.09);--ink:#EDEDF3;--mut:#A6A6B9;--vi:#7C3AED;--vi2:#C4B5FD;--glow:#A78BFA;--gr:#4ADE80;--bl:#60A5FA;--red:#FB7185}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html.pt [data-l=en],html.en [data-l=pt]{display:none!important}
+h1,h2,.disp{font-family:'Archivo Black',Inter,sans-serif;font-weight:400;letter-spacing:-.03em;line-height:.95;margin:0;text-wrap:balance}
+h3{margin:0;font-size:20px;line-height:1.25}p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}.band{position:relative;z-index:1;padding:clamp(72px,10vw,150px) 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px}.mut{color:var(--mut)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;color:#D4D4E0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(196,181,253,.5)}.btn.pri{background:var(--vi);border-color:var(--vi);color:#fff}.btn.pri:hover{box-shadow:0 12px 40px rgba(124,58,237,.55)}.btn.sm{min-height:44px;padding:0 16px;font-size:15px}
+:focus-visible{outline:2px solid var(--vi2);outline-offset:3px}
+.orb{border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0,#d6d6e2 14%,#7d7d90 45%,#26262f 76%,#0b0b10);box-shadow:0 30px 60px rgba(0,0,0,.6)}.orb.v{background:radial-gradient(circle at 32% 28%,#f5f0ff 0,#c4b5fd 16%,#7c3aed 50%,#3b0764 82%,#1a0533);box-shadow:0 30px 80px rgba(124,58,237,.45)}.orb.r{background:radial-gradient(circle at 32% 28%,#fff1f2 0,#fda4af 16%,#e11d48 52%,#6b0f24 85%);box-shadow:0 30px 70px rgba(225,29,72,.35)}
+@keyframes fl{50%{transform:translateY(-16px)}}.fl{animation:fl 6s ease-in-out infinite}.fl2{animation:fl 7s ease-in-out -2s infinite}.fl3{animation:fl 8s ease-in-out -4s infinite}
+.node{display:block;width:16px;height:16px;border-radius:50%;background:#1A1A26;border:2px solid #3A3A4E;transition:all .4s}.node.lit{background:var(--vi2);border-color:#fff;box-shadow:0 0 0 6px rgba(167,139,250,.18),0 0 24px var(--glow)}
+.kick{font:500 14px 'JetBrains Mono',monospace;color:var(--vi2)}
+.sh{display:flex;flex-direction:column;gap:16px;margin-bottom:clamp(40px,5vw,64px);max-width:820px}.sh.c{align-items:center;text-align:center;margin-inline:auto}.sh.r{align-items:flex-end;text-align:right;margin-left:auto}
+.sh h2{font-size:clamp(44px,7.5vw,104px)}.sh p{font-size:clamp(17px,1.6vw,20px);color:#C9C9D6;max-width:640px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <script src="flutter_bootstrap.js" async></script>
+<div id="page" style="position:relative">
+<svg id="fiber" aria-hidden="true" style="position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0;overflow:visible">
+<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs>
+<path id="fbBase" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="2"/>
+<path id="fbProg" fill="none" stroke="url(#fg)" stroke-width="2.5" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #A78BFA)"/>
+<circle id="fbHead" r="6" fill="#fff" style="filter:drop-shadow(0 0 10px #C4B5FD)"/>
+</svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(7,7,11,.72);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;white-space:nowrap}
+.av{position:relative;width:38px;height:38px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px rgba(196,181,253,.65),0 0 18px rgba(124,58,237,.55)}.av img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(1.05);transition:filter .4s}.av::after{content:"";position:absolute;inset:0;background:#7C3AED;mix-blend-mode:color;opacity:.75;transition:opacity .4s}.brand:hover .av img{filter:none}.brand:hover .av::after{opacity:0}
+.links{display:flex;gap:2px;overflow-x:auto;flex:1;justify-content:center;scrollbar-width:none}.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;color:#C9C9D6}.links a:hover{background:var(--card);color:#fff}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}.lang button{min-height:38px;min-width:44px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--ink);color:#07070B}
+@media (max-width:820px){.links{display:none}.nav .wrap{justify-content:space-between}}
+</style>
+<nav class="nav" aria-label="Principal">
+<div class="wrap">
+<a class="brand" href="#top"><span class="av"><img src="data:image/webp;base64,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" alt="Foto de Bernardo Melo" width="38" height="38"></span>Bernardo Melo</a>
+<div class="links">
+<a href="#sobre"><span data-l=pt>Sobre</span><span data-l=en>About</span></a>
+<a href="#entregas"><span data-l=pt>Entregas</span><span data-l=en>Deliveries</span></a>
+<a href="#agents">BMP Agents</a>
+<a href="#iafirst">IA First</a>
+<a href="#lab"><span data-l=pt>Lab Flutter</span><span data-l=en>Flutter Lab</span></a>
+<a href="#exp"><span data-l=pt>Experiência</span><span data-l=en>Experience</span></a>
+<a href="#projetos"><span data-l=pt>Projetos</span><span data-l=en>Projects</span></a>
+<a href="#contato"><span data-l=pt>Contato</span><span data-l=en>Contact</span></a>
+</div>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set="pt" aria-pressed="true">PT</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+</div>
+</nav>
+
+<style>
+.hero{position:relative;z-index:1;padding:clamp(48px,7vw,96px) 0 40px;text-align:center;overflow-x:clip}
+.hero .glow{position:absolute;left:50%;top:120px;width:min(1100px,120vw);height:760px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(124,58,237,.38),rgba(59,130,246,.14) 55%,transparent);filter:blur(30px);pointer-events:none;z-index:-1}
+.hero h1{font-size:clamp(56px,11vw,168px);line-height:.88;text-transform:uppercase;margin:22px 0 22px}.hero h1 .ch{display:inline-block}
+.hero .sub{max-width:720px;margin:0 auto;font-size:clamp(18px,1.9vw,22px);color:#C9C9D6}.hero .sub b{color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.stage{display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,40px);margin-top:64px;flex-wrap:wrap}
+.float{width:250px;text-align:left;padding:18px;font:13px/1.7 'JetBrains Mono',monospace}.float .t{font:600 13px Inter,sans-serif;color:var(--mut);margin-bottom:8px;display:flex;justify-content:space-between}
+.yk{color:#93C5FD}.ys{color:#FDE68A}.chk{color:var(--gr)}
+.phone{position:relative;width:250px;height:510px;border-radius:44px;background:#0B0B12;border:8px solid #23232E;box-shadow:0 50px 100px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06);overflow:hidden;text-align:left;flex:none}
+.phone::before{content:'';position:absolute;top:8px;left:50%;width:76px;height:22px;border-radius:12px;background:#000;transform:translateX(-50%);z-index:5}
+.scr{position:absolute;inset:0;padding:42px 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:12px}
+.wl-top{display:flex;align-items:center;gap:8px}.wl-lg{width:30px;height:30px;border-radius:10px;background:var(--b);display:grid;place-items:center;font-weight:800;color:#fff;transition:background .6s}
+.wl-bal{background:var(--b);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px;color:#fff;transition:background .6s;box-shadow:0 14px 30px -10px var(--b)}.wl-bal b{font-size:22px}
+.wl-acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center}.wl-acts span{background:#181822;border-radius:12px;padding:10px 0 8px;display:flex;flex-direction:column;align-items:center;gap:4px}.wl-acts i{width:18px;height:18px;border-radius:6px;background:var(--b);opacity:.85;transition:background .6s}
+.wl-li{display:flex;align-items:center;gap:10px;background:#14141D;border-radius:14px;padding:10px}.wl-li i{width:28px;height:28px;border-radius:50%;background:#262632}.wl-li span{flex:1;display:flex;flex-direction:column;gap:5px}.wl-li span u{height:7px;border-radius:4px;background:#2A2A36;text-decoration:none}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:64px;text-align:left}.stat{padding:24px}.stat .n{font:400 clamp(40px,4.4vw,60px)/1 'Archivo Black',sans-serif}.stat .n small{color:var(--vi2);font-size:.6em}.stat p{color:var(--mut);margin-top:10px;font-size:15px}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.float{display:none}}
+</style>
+<header class="hero" id="top">
+<div class="glow"></div>
+<span class="orb fl" aria-hidden="true" style="position:absolute;left:5%;top:140px;width:92px;height:92px"></span>
+<span class="orb r fl2" aria-hidden="true" style="position:absolute;right:7%;top:80px;width:60px;height:60px"></span>
+<span class="orb v fl3" aria-hidden="true" style="position:absolute;right:12%;top:560px;width:44px;height:44px"></span>
+<div class="wrap">
+<span class="pill"><span style="width:8px;height:8px;border-radius:50%;background:var(--gr);box-shadow:0 0 10px var(--gr)"></span><span data-l=pt>Disponível · remoto, híbrido, BH ou São Paulo</span><span data-l=en>Available · remote, hybrid, BH or São Paulo</span></span>
+<h1 id="heroName" aria-label="Bernardo Melo">Bernardo<br>Melo</h1>
+<p class="sub"><span data-l=pt>Engenheiro de Software Mobile. Levo <b>apps Flutter</b> da arquitetura à loja — de uma plataforma white label com <b>mais de 200 apps</b> a <b>agentes de IA</b> com Amazon Bedrock — e já transformei tarefas de um mês em minutos com automação.</span><span data-l=en>Mobile Software Engineer. I take <b>Flutter apps</b> from architecture to the store — from a white-label platform with <b>200+ apps</b> to <b>AI agents</b> on Amazon Bedrock — and I've turned month-long tasks into minutes with automation.</span></p>
+<div class="ctas">
+<a class="btn pri" href="#lab"><span data-l=pt>Mexer no Lab Flutter</span><span data-l=en>Play with the Flutter Lab</span></a>
+<a class="btn" href="#entregas"><span data-l=pt>Ver minhas principais entregas</span><span data-l=en>See my key deliveries</span></a>
+</div>
+<span class="node" style="margin:56px auto 0"></span>
+
+<div class="stage">
+<div class="card float fl2">
+<div class="t"><span id="wlFile">aurora.yaml</span><span class="chk">●</span></div>
+<div><span class="yk">app_name:</span> <span class="ys" id="wlYName">Conta Aurora</span></div>
+<div><span class="yk">bundle_id:</span> <span id="wlYId">br.com.aurora</span></div>
+<div><span class="yk">primary:</span> <span class="ys" id="wlYColor">"#7C3AED"</span></div>
+<div><span class="yk">features:</span></div>
+<div>&nbsp;&nbsp;- pix · pix_med</div>
+<div>&nbsp;&nbsp;- csat · agents</div>
+<div><span class="yk">sdui:</span> true</div>
+</div>
+<div class="fl"><div class="phone" id="wl" style="--b:#7C3AED"><div class="scr">
+<div class="wl-top"><span class="wl-lg" id="wlLogo">A</span><b id="wlName" style="font-size:14px">Conta Aurora</b></div>
+<div class="wl-bal"><span style="opacity:.85"><span data-l=pt>Saldo disponível</span><span data-l=en>Available balance</span></span><b>R$ ••••••</b></div>
+<div class="wl-acts"><span><i></i>Pix</span><span><i></i><span data-l=pt>Pagar</span><span data-l=en>Pay</span></span><span><i></i><span data-l=pt>Cartões</span><span data-l=en>Cards</span></span><span><i></i><span data-l=pt>Extrato</span><span data-l=en>History</span></span></div>
+<div class="wl-li"><i></i><span><u style="width:70%"></u><u style="width:40%"></u></span></div>
+<div class="wl-li"><i></i><span><u style="width:60%"></u><u style="width:30%"></u></span></div>
+<div class="wl-li"><i></i><span><u style="width:75%"></u><u style="width:45%"></u></span></div>
+<div style="margin-top:auto;text-align:center;color:var(--mut);font-size:12px">build <b id="wlBuild" style="color:#fff">#1</b> · Flutter</div>
+</div></div></div>
+<div class="card float fl3">
+<div class="t"><span>CI/CD pipeline</span><span class="mut" id="wlPipeName">aurora</span></div>
+<div id="wlPipe">
+<div>✓ flutter analyze</div><div>✓ flutter test</div><div>✓ build ipa · aab</div><div>✓ App Store Connect</div><div>✓ Google Play Console</div>
+</div>
+<div style="margin-top:10px;font-family:Inter,sans-serif;font-size:13px" class="mut"><span data-l=pt>Gerenciado pelo Hub</span><span data-l=en>Managed by the Hub</span></div>
+</div>
+</div>
+<p class="mut" style="font-size:13px;margin-top:20px"><span data-l=pt>Marcas fictícias, só para demonstrar o white label.</span><span data-l=en>Fictional brands, just to demo the white-label idea.</span></p>
+
+<div class="stats">
+<div class="card stat"><div class="n"><span data-count="7">0</span><small>+</small></div><p><span data-l=pt>anos em tecnologia</span><span data-l=en>years in tech</span></p></div>
+<div class="card stat"><div class="n"><span data-count="5">0</span><small>+</small></div><p><span data-l=pt>anos com Flutter e Dart</span><span data-l=en>years with Flutter and Dart</span></p></div>
+<div class="card stat"><div class="n"><span data-count="200">0</span><small>+</small></div><p><span data-l=pt>apps publicados pelo time na App Store e Google Play</span><span data-l=en>apps the team shipped to the App Store and Google Play</span></p></div>
+<div class="card stat"><div class="n">1 <small><span data-l=pt>mês</span><span data-l=en>mo</span></small>→<small>min</small></div><p><span data-l=pt>tarefas automatizadas na Localiza&amp;Co</span><span data-l=en>tasks automated at Localiza&amp;Co</span></p></div>
+</div>
+</div>
+</header>
+
+<style>
+.mq{overflow:hidden;display:flex;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq-t{display:flex;gap:12px;padding-right:12px;flex-shrink:0;width:max-content;animation:mq 50s linear infinite}.mq-r{animation-direction:reverse}.mq:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.tag{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:18px;font-weight:600;background:rgba(7,7,11,.6)}.tag.hi{background:var(--vi);border-color:var(--vi)}.tag.lt{background:var(--ink);color:#07070B}
+</style>
+<section aria-label="Stack" style="position:relative;z-index:1;padding:40px 0;display:flex;flex-direction:column;gap:12px">
+<div class="mq"><div class="mq-t" id="mq1"></div></div>
+<div class="mq"><div class="mq-t mq-r" id="mq2"></div></div>
+</section>
+
+<style>
+.words{font:400 clamp(28px,3.6vw,52px)/1.15 'Archivo Black',sans-serif;letter-spacing:-.02em;text-wrap:balance}.words .w{opacity:.16;transition:opacity .2s}
+.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}.about-grid .card{padding:26px}.about-grid h3{margin-bottom:8px}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="sobre">
+<div class="wrap">
+<div class="sh c"><span class="node"></span><span class="kick"><span data-l=pt>sobre mim</span><span data-l=en>about me</span></span></div>
+<p class="words" id="words" style="text-align:center;max-width:1080px;margin:0 auto"><span data-l=pt>Eu transformo Flutter em produto. Ajudei a construir uma plataforma white label com mais de 200 apps nas lojas, criei agentes de IA que entendem o app inteiro e, antes disso, automatizei processos que levavam um mês. Trabalho IA First, sem abrir mão de Clean Architecture, SOLID e testes.</span><span data-l=en>I turn Flutter into product. I helped build a white-label platform with 200+ apps in the stores, created AI agents that understand the whole app and, before that, automated processes that took a month. I work AI-first without giving up Clean Architecture, SOLID and tests.</span></p>
+<div class="about-grid">
+<div class="card rv"><h3><span data-l=pt>Ciclo completo</span><span data-l=en>Full lifecycle</span></h3><p class="mut"><span data-l=pt>Arquitetura, desenvolvimento, testes, CI/CD, publicação nas lojas e suporte em produção.</span><span data-l=en>Architecture, development, testing, CI/CD, store releases and production support.</span></p></div>
+<div class="card rv"><h3><span data-l=pt>Mobile + IA</span><span data-l=en>Mobile + AI</span></h3><p class="mut"><span data-l=pt>Do app Flutter ao back-end de agentes em C# (.NET) com Amazon Bedrock.</span><span data-l=en>From the Flutter app to the agent back-end in C# (.NET) on Amazon Bedrock.</span></p></div>
+<div class="card rv"><h3><span data-l=pt>Base sólida</span><span data-l=en>Solid roots</span></h3><p class="mut"><span data-l=pt>Mais de 5 anos na Localiza&amp;Co com sistemas corporativos de grande escala, antes do mobile.</span><span data-l=en>5+ years at Localiza&amp;Co on large-scale enterprise systems before mobile.</span></p></div>
+</div>
+</div>
+</section>
+
+<style>
+.scrolly{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,6vw,96px)}
+.step{min-height:78vh;display:flex;align-items:center}.step .card{padding:clamp(24px,3vw,36px);opacity:.35;transform:scale(.97);transition:opacity .5s,transform .5s,border-color .5s}.step.on .card{opacity:1;transform:none;border-color:rgba(167,139,250,.45)}
+.step .num{font:500 14px 'JetBrains Mono',monospace;color:var(--vi2)}.step h3{font-size:clamp(24px,2.6vw,34px);margin:10px 0 12px}.step p{color:#C9C9D6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{background:rgba(124,58,237,.18);color:#DDD6FE;border-radius:999px;padding:6px 12px;font-size:14px}
+.stick{position:sticky;top:14vh;align-self:start;height:max-content}
+.sv{position:absolute;inset:0;padding:42px 14px 14px;display:flex;flex-direction:column;gap:9px;font-size:12px;opacity:0;transform:translateY(18px) scale(.98);transition:opacity .5s,transform .5s;pointer-events:none}.sv.on{opacity:1;transform:none}
+.icons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.icons i{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;font-size:13px;opacity:0;transform:scale(.6);transition:opacity .4s,transform .4s}.sv.on .icons i{opacity:1;transform:none}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#14141D;border-radius:12px;padding:9px 10px}
+.tg{width:30px;height:17px;border-radius:9px;background:#2A2A36;position:relative;flex:none}.tg::after{content:'';position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:#777;transition:.3s}.tg.on{background:var(--gr)}.tg.on::after{left:15px;background:#fff}
+.bar{height:6px;border-radius:3px;background:#22222C;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--vi),var(--bl));transition:width 2.4s ease}.sv.on .bar i{width:100%}
+.tl3{display:flex;flex-direction:column;gap:0;padding-left:6px}.tl3 div{display:flex;gap:10px;align-items:flex-start;padding-bottom:14px;position:relative}.tl3 div::before{content:'';position:absolute;left:5px;top:14px;bottom:0;width:2px;background:#2A2A36}.tl3 div:last-child::before{display:none}.tl3 b.d{width:12px;height:12px;border-radius:50%;flex:none;margin-top:2px;background:#2A2A36}
+.bub{max-width:84%;border-radius:14px;padding:8px 11px;line-height:1.4}.bub.me{align-self:flex-end;background:var(--vi);color:#fff;border-bottom-right-radius:4px}.bub.ai{align-self:flex-start;background:#1C1C27;border-bottom-left-radius:4px}
+.co{display:flex;align-items:center;gap:10px;font:500 14px Inter,sans-serif;color:var(--mut);margin-bottom:4px}.logo.sm{width:34px;height:34px;border-radius:10px;font-size:11px}.lay{border-radius:12px;padding:12px;text-align:center;font-weight:600;color:#fff}.sv .arr{font-size:14px}.sw2{width:28px;height:28px;border-radius:8px;display:block}.mon{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#14141D;border-radius:12px;padding:10px}.spark{display:flex;align-items:flex-end;gap:3px;height:28px}.spark i{display:block;width:6px;border-radius:2px;background:#60A5FA}
+.sc{display:flex;flex-wrap:wrap;gap:6px}.sc span{border:1px solid rgba(196,181,253,.5);color:var(--vi2);border-radius:999px;padding:5px 9px}
+@media (max-width:900px){.scrolly{grid-template-columns:minmax(0,1fr)}.stick{order:-1;top:76px;z-index:0;display:flex;justify-content:center;height:300px}.stick .phone{transform:scale(.56);transform-origin:top center}.steps{position:relative;z-index:2}.step{min-height:78vh;align-items:flex-end;padding-bottom:4vh}.step .card{background:rgba(14,14,22,.96);box-shadow:0 -20px 40px rgba(7,7,11,.8)}}
+</style>
+<section class="band" id="entregas">
+<div class="wrap">
+<div class="sh"><span class="node"></span><span class="kick">2019 — 2026</span>
+<h2><span data-l=pt>Principais entregas</span><span data-l=en>Key deliveries</span></h2>
+<p><span data-l=pt>Do primeiro script de automação aos apps nas lojas e agentes de IA. Role e veja cada entrega na tela.</span><span data-l=en>From my first automation script to apps in the stores and AI agents. Scroll to see each delivery on screen.</span></p></div>
+<div class="scrolly">
+<div class="steps">
+
+<div class="step" data-s="0"><div class="card"><div class="co"><span class="logo sm" style="background:#1E40AF">BMP</span><span>BMP · 2025 — <span data-l=pt>hoje</span><span data-l=en>now</span> · <span data-l=pt>trabalho de time</span><span data-l=en>team effort</span></span></div>
+<h3><span data-l=pt>+200 apps white label, publicados por pipeline</span><span data-l=en>200+ white-label apps, shipped by pipeline</span></h3>
+<p><span data-l=pt>Uma base Flutter gera o app de cada parceiro: marca, cores e features por configuração. Um Hub controla as lojas, o status de cada app, Remote Config e feature flags, e a publicação na App Store e na Google Play sai por CI/CD.</span><span data-l=en>One Flutter codebase generates each partner's app: brand, colors and features through configuration. A Hub controls the stores, each app's status, Remote Config and feature flags, and releases to the App Store and Google Play run through CI/CD.</span></p>
+<div class="chips"><span class="chip">Flutter</span><span class="chip">Multi-tenant</span><span class="chip">Hub</span><span class="chip">CI/CD</span><span class="chip">Feature flags</span></div></div></div>
+
+<div class="step" data-s="1"><div class="card"><div class="co"><span class="logo sm" style="background:#1E40AF">BMP</span><span>BMP · <span data-l=pt>trabalho de time</span><span data-l=en>team effort</span></span></div>
+<h3><span data-l=pt>Server-Driven UI, Pix MED e CSAT em produção</span><span data-l=en>Server-Driven UI, Pix MED and CSAT in production</span></h3>
+<p><span data-l=pt>Telas descritas pelo servidor e montadas com o Design System, sem nova versão na loja. Junto, funcionalidades reguladas do sistema financeiro: a devolução do Pix (MED) e a pesquisa de satisfação.</span><span data-l=en>Server-described screens built with the Design System, without a store release. Alongside them, regulated financial features: the Pix refund mechanism (MED) and the satisfaction survey.</span></p>
+<div class="chips"><span class="chip">SDUI</span><span class="chip">Design System</span><span class="chip">Pix MED</span><span class="chip">CSAT</span></div></div></div>
+
+<div class="step" data-s="2"><div class="card"><div class="co"><span class="logo sm orb v" style="border-radius:50%"></span><span><span data-l=pt>Criado por mim</span><span data-l=en>Built by me</span> · 2026</span></div>
+<h3><span data-l=pt>Agentes de IA que conhecem o app inteiro</span><span data-l=en>AI agents that know the whole app</span></h3>
+<p><span data-l=pt>Desenhei e construí o BMP Agents em C# (.NET) com Amazon Bedrock, e a base de conhecimento que alimenta skills do Claude para migrar telas e revisar PRs. O cliente conversa no app e recebe respostas com atalhos para a tela certa.</span><span data-l=en>I designed and built BMP Agents in C# (.NET) on Amazon Bedrock, plus the knowledge base that feeds Claude skills to migrate screens and review PRs. Customers chat in the app and get answers with shortcuts to the right screen.</span></p>
+<div class="chips"><span class="chip">Amazon Bedrock</span><span class="chip">C# .NET</span><span class="chip">Claude skills</span></div>
+<a class="btn sm" href="#agents" style="margin-top:20px"><span data-l=pt>Ver a arquitetura ↓</span><span data-l=en>See the architecture ↓</span></a></div></div>
+
+<div class="step" data-s="3"><div class="card"><div class="co"><span class="logo sm lg-vexa" role="img" aria-label="Vexa"></span><span>Vexa Soluções · 2025</span></div>
+<h3><span data-l=pt>Um app reescrito do zero, até a Google Play</span><span data-l=en>An app rewritten from scratch, all the way to Google Play</span></h3>
+<p><span data-l=pt>Assumi um projeto e reconstruí a base com arquitetura escalável em BLoC e Clean Code: toda a interface, a regra de negócio em Dart e as integrações com APIs de terceiros. O app PriJorge foi publicado na Google Play.</span><span data-l=en>I took over a project and rebuilt its foundation with a scalable BLoC architecture and Clean Code: the whole UI, the Dart business logic and third-party API integrations. The PriJorge app shipped on Google Play.</span></p>
+<div class="chips"><span class="chip">BLoC</span><span class="chip">Clean Code</span><span class="chip">Google Play</span></div></div></div>
+
+<div class="step" data-s="4"><div class="card"><div class="co"><span class="logo sm" style="background:#27272A">C1</span><span>CodeOne Software · 2023 — 2025</span></div>
+<h3><span data-l=pt>Apps de ponta a ponta para iOS e Android</span><span data-l=en>End-to-end apps for iOS and Android</span></h3>
+<p><span data-l=pt>Ciclo completo, da concepção à publicação: Design System e Clean Architecture para apps consistentes, APIs REST e Firebase (autenticação, notificações, armazenamento). Projetos internacionais em inglês, com reconhecimento dos clientes.</span><span data-l=en>Full lifecycle, from concept to release: Design System and Clean Architecture for consistent apps, REST APIs and Firebase (auth, notifications, storage). International projects in English, recognized by clients.</span></p>
+<div class="chips"><span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Firebase</span><span class="chip"><span data-l=pt>Inglês</span><span data-l=en>English</span></span></div></div></div>
+
+<div class="step" data-s="5"><div class="card"><div class="co"><span class="logo sm lg-loc" role="img" aria-label="Localiza&amp;Co"></span><span>Localiza&amp;Co · 2019 — 2020</span></div>
+<h3><span data-l=pt>De um mês para poucos minutos</span><span data-l=en>From a month to a few minutes</span></h3>
+<p><span data-l=pt>Criei a automação de documentação do time de peças: tarefas que levavam até um mês passaram a levar minutos. Automatizei o disparo mensal de e-mails para 5 minutos e integrei APIs externas às regras de garantia, eliminando controles manuais.</span><span data-l=en>I built the documentation automation for the parts team: tasks that took up to a month now take minutes. I automated the monthly email run down to 5 minutes and wired external APIs into the warranty rules, removing manual controls.</span></p>
+<div class="chips"><span class="chip">VB</span><span class="chip">SQL</span><span class="chip">APIs</span><span class="chip">SAP WebI</span></div></div></div>
+
+<div class="step" data-s="6"><div class="card"><div class="co"><span class="logo sm lg-loc" role="img" aria-label="Localiza&amp;Co"></span><span>Localiza&amp;Co · 2020 — 2024</span></div>
+<h3><span data-l=pt>Sistemas de grande escala, vigiados de perto</span><span data-l=en>Large-scale systems, closely watched</span></h3>
+<p><span data-l=pt>Desenvolvi sistemas corporativos em C# (.NET Core), Dart/Flutter e APIs REST na maior locadora da América Latina, e monitorei integrações com Kafka, Datadog, AppDynamics e Zabbix para detectar incidentes antes do cliente.</span><span data-l=en>I built enterprise systems in C# (.NET Core), Dart/Flutter and REST APIs at Latin America's largest car rental company, and monitored integrations with Kafka, Datadog, AppDynamics and Zabbix to catch incidents before customers did.</span></p>
+<div class="chips"><span class="chip">C# .NET</span><span class="chip">Kafka</span><span class="chip">Datadog</span><span class="chip">Azure · K8s</span></div></div></div>
+</div>
+
+<div class="stick"><div class="phone" id="sp">
+<div class="sv on" data-s="0"><b style="font-size:14px"><span data-l=pt>Apps dos parceiros</span><span data-l=en>Partner apps</span></b><div class="icons" id="icons"></div>
+<div style="text-align:center;padding:6px 0"><div class="disp" style="font-size:40px">200+</div><span class="mut"><span data-l=pt>apps publicados</span><span data-l=en>published apps</span></span></div>
+<div class="row"><span>Hub · v4.12</span><span style="color:var(--gr)">● live</span></div>
+<div class="row"><span>pix_med</span><span class="tg on"></span></div>
+<span class="mut">pipeline → App Store · Google Play</span><div class="bar"><i></i></div></div>
+
+<div class="sv" data-s="1"><code style="font:11px/1.5 'JetBrains Mono',monospace;color:#93C5FD;background:#14141D;border-radius:10px;padding:8px">{"type":"banner","variant":"promo"}</code>
+<div style="background:linear-gradient(135deg,#7C3AED,#2563EB);border-radius:16px;padding:16px;color:#fff"><b style="font-size:15px"><span data-l=pt>Cashback em dobro</span><span data-l=en>Double cashback</span></b><div style="opacity:.85"><span data-l=pt>Vindo do servidor</span><span data-l=en>Sent by the server</span></div></div>
+<b style="margin-top:4px"><span data-l=pt>Devolução Pix (MED)</span><span data-l=en>Pix refund (MED)</span></b>
+<div class="tl3"><div><b class="d" style="background:var(--gr)"></b><span><span data-l=pt>Solicitação aberta</span><span data-l=en>Request opened</span></span></div><div><b class="d" style="background:#FBBF24"></b><span><span data-l=pt>Em análise</span><span data-l=en>Under review</span></span></div><div><b class="d"></b><span><span data-l=pt>Valor devolvido</span><span data-l=en>Amount returned</span></span></div></div>
+<div class="row" style="flex-direction:column;align-items:flex-start;margin-top:auto"><b><span data-l=pt>Como foi seu atendimento?</span><span data-l=en>How was your experience?</span></b><span style="color:#FBBF24;font-size:18px;letter-spacing:3px">★★★★★</span></div></div>
+
+<div class="sv" data-s="2"><div style="display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:1px solid #22222C"><span class="orb v" style="width:26px;height:26px"></span><span><b><span data-l=pt>Atendimento IA</span><span data-l=en>AI support</span></b><br><span style="color:var(--gr);font-size:11px">online</span></span></div>
+<div class="bub me"><span data-l=pt>Quanto gastei com mercado esse mês?</span><span data-l=en>How much did I spend on groceries this month?</span></div>
+<div class="bub ai"><span data-l=pt>Consultei seu extrato: 14 compras em mercados neste mês. Quer ver o detalhe?</span><span data-l=en>I checked your statement: 14 grocery purchases this month. Want the details?</span></div>
+<div class="sc"><span><span data-l=pt>Abrir extrato</span><span data-l=en>Open statement</span> ↗</span><span><span data-l=pt>Minhas chaves Pix</span><span data-l=en>My Pix keys</span> ↗</span></div>
+<div style="margin-top:auto;background:#1C1C27;border-radius:999px;padding:10px 14px" class="mut"><span data-l=pt>Pergunte qualquer coisa…</span><span data-l=en>Ask anything…</span></div></div>
+
+<div class="sv" data-s="3"><b style="font-size:14px"><span data-l=pt>Reescrita do zero</span><span data-l=en>Rewritten from scratch</span></b>
+<div class="lay" style="background:#1E3A8A">UI · Widgets</div><div class="arr">↓</div>
+<div class="lay" style="background:#5B21B6">BLoC</div><div class="arr">↓</div>
+<div class="lay" style="background:#0F766E">Repositories</div><div class="arr">↓</div>
+<div class="lay" style="background:#3F3F46"><span data-l=pt>APIs de terceiros</span><span data-l=en>Third-party APIs</span></div>
+<div class="row" style="margin-top:auto"><span>PriJorge</span><span style="color:var(--gr)">Google Play ✓</span></div></div>
+
+<div class="sv" data-s="4"><b style="font-size:14px"><span data-l=pt>Ciclo completo</span><span data-l=en>Full lifecycle</span></b>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="row" style="flex-direction:column;height:76px;justify-content:center"><b style="font-size:16px">iOS</b><span style="color:var(--gr)">✓</span></div><div class="row" style="flex-direction:column;height:76px;justify-content:center"><b style="font-size:16px">Android</b><span style="color:var(--gr)">✓</span></div></div>
+<span class="mut">Design System</span>
+<div style="display:flex;gap:6px"><i class="sw2" style="background:#7C3AED"></i><i class="sw2" style="background:#2563EB"></i><i class="sw2" style="background:#059669"></i><i class="sw2" style="background:#F59E0B"></i><i class="sw2" style="background:#E11D48"></i></div>
+<div class="row"><span>Firebase Auth</span><span style="color:var(--gr)">✓</span></div><div class="row"><span>Push</span><span style="color:var(--gr)">✓</span></div><div class="row"><span>REST APIs</span><span style="color:var(--gr)">✓</span></div>
+<div class="row" style="margin-top:auto"><span><span data-l=pt>Clientes</span><span data-l=en>Clients</span></span><span>PT ⇄ EN</span></div></div>
+
+<div class="sv" data-s="5"><b style="font-size:14px"><span data-l=pt>Automação de documentação</span><span data-l=en>Documentation automation</span></b>
+<div style="text-align:center;padding:18px 0 6px"><div class="mut" style="font-size:18px;text-decoration:line-through"><span data-l=pt>até 1 mês</span><span data-l=en>up to 1 month</span></div><div class="disp" style="font-size:36px;color:#86EFAC;margin-top:6px"><span data-l=pt>minutos</span><span data-l=en>minutes</span></div></div>
+<div class="bar"><i></i></div>
+<div class="row" style="margin-top:8px"><span><span data-l=pt>E-mails mensais</span><span data-l=en>Monthly emails</span></span><b>5 min</b></div>
+<div class="row"><span><span data-l=pt>Regras de garantia</span><span data-l=en>Warranty rules</span></span><span style="color:var(--gr)">API ✓</span></div>
+<div class="row"><span><span data-l=pt>Relatórios gerenciais</span><span data-l=en>Management reports</span></span><span>SQL</span></div></div>
+
+<div class="sv" data-s="6"><b style="font-size:14px"><span data-l=pt>Monitoramento</span><span data-l=en>Monitoring</span></b>
+<div class="mon"><span>Kafka</span><span class="spark"><i style="height:40%"></i><i style="height:55%"></i><i style="height:35%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:50%"></i></span></div>
+<div class="mon"><span>Datadog</span><span class="spark"><i style="height:30%"></i><i style="height:35%"></i><i style="height:32%"></i><i style="height:38%"></i><i style="height:34%"></i><i style="height:36%"></i></span></div>
+<div class="mon"><span>AppDynamics</span><span class="spark"><i style="height:50%"></i><i style="height:45%"></i><i style="height:60%"></i><i style="height:95%;background:#FB7185"></i><i style="height:40%"></i><i style="height:45%"></i></span></div>
+<div class="mon"><span>Zabbix</span><span class="spark"><i style="height:25%"></i><i style="height:30%"></i><i style="height:28%"></i><i style="height:26%"></i><i style="height:30%"></i><i style="height:27%"></i></span></div>
+<div class="row" style="margin-top:auto;border:1px solid rgba(251,113,133,.5)"><span style="color:#FDA4AF"><span data-l=pt>Pico detectado</span><span data-l=en>Spike detected</span></span><span style="color:var(--gr)"><span data-l=pt>tratado ✓</span><span data-l=en>handled ✓</span></span></div></div>
+</div></div>
+</div>
+<p class="mut" style="font-size:13px;margin-top:24px"><span data-l=pt>Telas ilustrativas, sem dados reais.</span><span data-l=en>Illustrative screens, no real data.</span></p>
+</div>
+</section>
+
+<style>
+.flow{display:flex;align-items:center;gap:0;margin-top:8px}
+.nd{flex:none;width:clamp(128px,13vw,168px);padding:16px;border-radius:20px;background:#101019;border:1px solid var(--line);text-align:center;transition:border-color .3s,box-shadow .3s,transform .3s}.nd b{display:block;font-size:15px}.nd span{font-size:13px;color:var(--mut)}
+.nd.main{background:linear-gradient(160deg,#2E1065,#101019);border-color:rgba(167,139,250,.5)}.nd.hot{border-color:#fff;box-shadow:0 0 0 4px rgba(167,139,250,.25),0 0 40px rgba(167,139,250,.5);transform:translateY(-4px)}
+.cn{flex:1;height:2px;min-width:20px;background:rgba(167,139,250,.25);position:relative}.cn::after{content:'';position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:50%;background:#C4B5FD;box-shadow:0 0 12px #A78BFA;animation:pk 1.8s linear infinite}.cn.bi::before{content:'';position:absolute;top:-3px;right:0;width:8px;height:8px;border-radius:50%;background:#93C5FD;box-shadow:0 0 12px #60A5FA;animation:pkb 1.8s linear infinite}
+@keyframes pk{to{left:calc(100% - 8px)}}@keyframes pkb{to{right:calc(100% - 8px)}}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}.tool{border:1px dashed rgba(196,181,253,.45);border-radius:14px;padding:10px 14px;font-size:15px;transition:all .3s}.tool.hot{background:var(--vi);border-style:solid;border-color:var(--vi);color:#fff}
+.ag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;margin-top:40px}
+.term{background:#05050A;border:1px solid var(--line);border-radius:20px;padding:18px;font:13px/1.8 'JetBrains Mono',monospace;min-height:260px;display:flex;flex-direction:column}.term .ln{opacity:0;transform:translateY(6px);transition:.3s}.term .ln.on{opacity:1;transform:none}
+.qs{display:flex;flex-wrap:wrap;gap:8px}
+.nn-wrap{margin-top:clamp(64px,8vw,110px);display:flex;flex-direction:column;gap:28px}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.ideas .card{padding:26px;display:flex;flex-direction:column;gap:10px}.ix{font:500 14px 'JetBrains Mono',monospace;color:var(--vi2)}
+@media (max-width:900px){.ideas{grid-template-columns:1fr}}
+@media (max-width:980px){.flow{flex-direction:column}.nd{width:min(280px,100%)}.cn{width:2px;height:30px;flex:none;min-width:0}.cn::after{left:-3px;animation:pkv 1.8s linear infinite}.cn.bi::before{left:-3px;right:auto;animation:pkv2 1.8s linear infinite}@keyframes pkv{0%{top:0}100%{top:calc(100% - 8px)}}@keyframes pkv2{0%{top:calc(100% - 8px)}100%{top:0}}.ag{grid-template-columns:1fr}}
+</style>
+<section class="band" id="agents">
+<div class="wrap">
+<div class="sh r"><span class="node"></span><span class="kick">BMP Agents · C# .NET · Amazon Bedrock</span>
+<h2><span data-l=pt>Agentes de IA que conhecem o app inteiro</span><span data-l=en>AI agents that know the whole app</span></h2>
+<p><span data-l=pt>Criei do zero um back-end de agentes de IA, o BMP Agents, pensado para orquestrar a empresa inteira e ser plugado em canais internos e externos.</span><span data-l=en>I built an AI agent back-end from scratch, BMP Agents, designed to orchestrate the whole company and plug into internal and external channels.</span></p></div>
+
+<div class="card rv" style="padding:clamp(20px,3vw,40px)">
+<div class="flow" id="flow">
+<div class="nd" data-k="app"><b>App Flutter</b><span><span data-l=pt>cliente no chat</span><span data-l=en>customer chat</span></span></div><div class="cn"></div>
+<div class="nd" data-k="bff"><b>BFF</b><span>back-end for front-end</span></div><div class="cn"></div>
+<div class="nd" data-k="gw"><b>Gateway</b><span><span data-l=pt>pré-filtros e segurança</span><span data-l=en>pre-filters and security</span></span></div><div class="cn"></div>
+<div class="nd main" data-k="ag"><b>BMP Agents</b><span>C# · .NET</span></div><div class="cn bi"></div>
+<div class="nd" data-k="llm"><b>Amazon Bedrock</b><span>LLM · AWS</span></div>
+</div>
+<div class="tools" id="tools">
+<span class="tool" data-k="ext"><span data-l=pt>Extrato</span><span data-l=en>Statement</span></span>
+<span class="tool" data-k="usr"><span data-l=pt>Dados do usuário</span><span data-l=en>User data</span></span>
+<span class="tool" data-k="pix"><span data-l=pt>Chaves Pix</span><span data-l=en>Pix keys</span></span>
+<span class="tool" data-k="sc"><span data-l=pt>Atalhos no app</span><span data-l=en>In-app shortcuts</span></span>
+<span class="tool" data-k="more"><span data-l=pt>+ tudo o que o app faz</span><span data-l=en>+ everything the app does</span></span>
+</div>
+</div>
+
+<div class="ag">
+<div class="card rv" style="padding:28px;display:flex;flex-direction:column;gap:14px">
+<h3><span data-l=pt>Como funciona</span><span data-l=en>How it works</span></h3>
+<ul style="margin:0;padding-left:20px;color:#C9C9D6;display:flex;flex-direction:column;gap:10px">
+<li><span data-l=pt>Integração direta com o BFF e o back-end, passando por um gateway com pré-filtros antes de chegar ao modelo.</span><span data-l=en>Direct integration with the BFF and back-end, through a gateway with pre-filters before reaching the model.</span></li>
+<li><span data-l=pt>O agente usa o Amazon Bedrock para entender a pergunta e decidir quais ferramentas chamar.</span><span data-l=en>The agent uses Amazon Bedrock to understand the question and decide which tools to call.</span></li>
+<li><span data-l=pt>Ferramentas consultam extrato, dados do usuário, chaves Pix e o resto do app.</span><span data-l=en>Tools query statements, user data, Pix keys and the rest of the app.</span></li>
+<li><span data-l=pt>A resposta volta com atalhos que abrem a tela certa no app.</span><span data-l=en>Answers come back with shortcuts that open the right screen in the app.</span></li>
+<li><span data-l=pt>Arquitetura pronta para uso interno (times da empresa) e externo (clientes e parceiros).</span><span data-l=en>Architecture ready for internal (company teams) and external (customers and partners) use.</span></li>
+</ul>
+</div>
+<div class="rv" style="display:flex;flex-direction:column;gap:12px">
+<div class="qs" id="qs">
+<button class="btn sm" type="button" data-q="0"><span data-l=pt>Qual meu saldo?</span><span data-l=en>What's my balance?</span></button>
+<button class="btn sm" type="button" data-q="1"><span data-l=pt>Quais minhas chaves Pix?</span><span data-l=en>What are my Pix keys?</span></button>
+<button class="btn sm" type="button" data-q="2"><span data-l=pt>Quero contestar um Pix</span><span data-l=en>I want to dispute a Pix</span></button>
+</div>
+<div class="term" id="term" aria-live="polite"><span class="mut">› <span data-l=pt>escolha uma pergunta para ver o caminho dela</span><span data-l=en>pick a question to watch its path</span></span></div>
+<p class="mut" style="font-size:13px"><span data-l=pt>Simulação ilustrativa do fluxo, sem dados reais.</span><span data-l=en>Illustrative simulation of the flow, no real data.</span></p>
+</div>
+</div>
+
+<div class="nn-wrap rv">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:760px">
+<span class="kick"><span data-l=pt>como eu desenho a IA</span><span data-l=en>how I design the AI</span></span>
+<h3 class="disp" style="font-size:clamp(30px,3.6vw,48px)"><span data-l=pt>O modelo não toca em endpoint. Ele escolhe chaves.</span><span data-l=en>The model never touches an endpoint. It picks keys.</span></h3>
+<p class="mut" style="font-size:18px"><span data-l=pt>A pergunta entra, passa pelos pré-filtros, ativa só as chaves permitidas e sai como resposta e atalho. A IA nunca vê a infraestrutura por trás.</span><span data-l=en>The question comes in, passes the pre-filters, activates only allowed keys and comes out as an answer and a shortcut. The AI never sees the infrastructure behind it.</span></p>
+</div>
+<div class="ideas">
+<div class="card"><span class="ix">01</span><h3><span data-l=pt>Nasceu na Impulsify</span><span data-l=en>Born at Impulsify</span></h3><p class="mut"><span data-l=pt>Desenhei a arquitetura de agentes primeiro na Impulsify, atendendo e vendendo no WhatsApp. Depois levei a mesma ideia para um banco, adaptada às regras do setor financeiro.</span><span data-l=en>I first designed the agent architecture at Impulsify, selling and supporting on WhatsApp. Then I brought the same idea to a bank, adapted to financial-sector rules.</span></p></div>
+<div class="card"><span class="ix">02</span><h3><span data-l=pt>Chaves, não endpoints</span><span data-l=en>Keys, not endpoints</span></h3><p class="mut"><span data-l=pt>O agente não conhece URLs nem tokens. Ele pede uma chave (como extrato.consultar) e o back-end resolve a chave na chamada real, com a sessão do próprio usuário.</span><span data-l=en>The agent knows no URLs or tokens. It asks for a key (like statement.read) and the back-end resolves it into the real call, with the user's own session.</span></p></div>
+<div class="card"><span class="ix">03</span><h3><span data-l=pt>Seguro por desenho</span><span data-l=en>Secure by design</span></h3><p class="mut"><span data-l=pt>Pré-filtros no gateway barram pedidos fora do escopo antes do modelo. Uma lista fechada de chaves limita o que a IA pode fazer, e cada chamada fica rastreável.</span><span data-l=en>Gateway pre-filters block out-of-scope requests before the model. A closed list of keys limits what the AI can do, and every call is traceable.</span></p></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.kflow .nd{width:clamp(130px,14vw,180px)}
+.rvw{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.diff{margin:0;background:#05050A;border:1px solid var(--line);border-radius:16px;padding:14px 0;font:13px/1.75 'JetBrains Mono',monospace;overflow-x:auto}
+.dl{display:flex;gap:12px;padding:0 16px;white-space:pre;transition:background .3s,box-shadow .3s}.dl i{font-style:normal;color:#55556A;width:22px;text-align:right;flex:none;user-select:none}
+.dl.del{background:rgba(251,113,133,.08);color:#FDA4AF}.dl.add{background:rgba(74,222,128,.08);color:#BBF7D0}.dl.hl{box-shadow:inset 3px 0 0 #FDE68A;background:rgba(253,230,138,.14)}
+.rvc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;min-height:250px}
+.rvc li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:#101019;font-size:15px;animation:pin .4s ease}
+.rvc li b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;color:#07070B}.rvc li.ok b{background:var(--gr)}.rvc li.bad b{background:#FDA4AF}
+.rvc li small{display:block;font:12px 'JetBrains Mono',monospace;color:var(--mut);margin-top:2px}
+@media (max-width:980px){.rvw{grid-template-columns:1fr}}
+</style>
+<section class="band" id="iafirst">
+<div class="wrap">
+<div class="sh"><span class="node"></span><span class="kick"><span data-l=pt>IA First no dia a dia do time</span><span data-l=en>AI-first in the team's daily work</span></span>
+<h2><span data-l=pt>Uma base de conhecimento que migra e revisa código</span><span data-l=en>A knowledge base that migrates and reviews code</span></h2>
+<p><span data-l=pt>Criei a base de conhecimento que guarda como o time pensa e decide. Ela alimenta skills do Claude que trouxeram a nova interface do app para o novo Design System e revisam cada PR, apontando o que está certo e o que está errado. O time só revisa e aprova.</span><span data-l=en>I created the knowledge base that captures how the team thinks and decides. It feeds Claude skills that brought the app's new interface onto the new Design System and review every PR, flagging what's right and what's wrong. The team just reviews and approves.</span></p></div>
+
+<div class="card rv" style="padding:clamp(20px,3vw,40px)">
+<div class="flow kflow" id="kflow">
+<div class="nd" data-k="0"><b><span data-l=pt>Decisões do time</span><span data-l=en>Team decisions</span></b><span><span data-l=pt>discussões, padrões</span><span data-l=en>discussions, standards</span></span></div><div class="cn"></div>
+<div class="nd main" data-k="1"><b><span data-l=pt>Base de conhecimento</span><span data-l=en>Knowledge base</span></b><span><span data-l=pt>Design System, arquitetura</span><span data-l=en>Design System, architecture</span></span></div><div class="cn"></div>
+<div class="nd" data-k="2"><b><span data-l=pt>Skills do Claude</span><span data-l=en>Claude skills</span></b><span><span data-l=pt>consomem a base</span><span data-l=en>consume the base</span></span></div><div class="cn"></div>
+<div class="nd" data-k="3"><b><span data-l=pt>Migração + review</span><span data-l=en>Migration + review</span></b><span><span data-l=pt>nova UI e PRs revisadas</span><span data-l=en>new UI and reviewed PRs</span></span></div><div class="cn"></div>
+<div class="nd" data-k="4"><b><span data-l=pt>Time aprova</span><span data-l=en>Team approves</span></b><span><span data-l=pt>humano no controle</span><span data-l=en>human in control</span></span></div>
+</div>
+</div>
+
+<div class="rvw">
+<div class="rv" style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span class="kick">PR #482 · pay_button.dart</span><span class="mut" style="font-size:14px"><span data-l=pt>migração para o novo Design System</span><span data-l=en>migration to the new Design System</span></span></div>
+<div class="diff" id="diff">
+<div class="dl" data-ln="1"><i>38</i>  Widget build(BuildContext context) {</div>
+<div class="dl del" data-ln="2"><i>39</i>- return OldCard(</div>
+<div class="dl add" data-ln="3"><i>39</i>+ return DsCard(</div>
+<div class="dl" data-ln="4"><i>40</i>    child: Column(children: [</div>
+<div class="dl del" data-ln="5"><i>41</i>-     Text('Pagar', style: TextStyle(fontSize: 14)),</div>
+<div class="dl add" data-ln="6"><i>41</i>+     Text(context.l10n.pay, style: DsText.body),</div>
+<div class="dl add" data-ln="7"><i>42</i>+     Container(color: Color(0xFF7C3AED), height: 1),</div>
+<div class="dl add" data-ln="8"><i>43</i>+     DsButton.primary(label: context.l10n.confirm,</div>
+<div class="dl add" data-ln="9"><i>44</i>+       onPressed: onPay),</div>
+<div class="dl" data-ln="10"><i>45</i>    ]),</div>
+<div class="dl" data-ln="11"><i>46</i>  );</div>
+</div>
+<p class="mut" style="font-size:13px"><span data-l=pt>Exemplo ilustrativo, não é código real da BMP.</span><span data-l=en>Illustrative example, not real BMP code.</span></p>
+</div>
+<div class="card rv" style="padding:22px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3><span data-l=pt>Review com a base de conhecimento</span><span data-l=en>Review with the knowledge base</span></h3><button class="btn sm pri" type="button" id="rvRun"><span data-l=pt>Rodar review</span><span data-l=en>Run review</span></button></div>
+<ul class="rvc" id="rvList" aria-live="polite"></ul>
+<div id="rvSum" style="font-weight:600"></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.mapw{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;border-radius:32px;border:1px solid var(--line);background:radial-gradient(60% 70% at 40% 50%,rgba(124,58,237,.18),transparent 70%),#06060B;overflow:hidden}
+.map{position:relative;height:clamp(600px,80vh,840px);touch-action:manipulation}.map canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.mapinfo{align-self:stretch;padding:28px;border-left:1px solid var(--line);background:rgba(10,10,18,.6);display:flex;flex-direction:column;justify-content:flex-end}
+.mapinfo h3{margin:6px 0 8px;font-size:22px}.mapinfo p{color:#C9C9D6;font-size:16px}.mapinfo .nb{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.mapinfo .nb span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:#D4D4E0}
+.groups{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:18px}.groups button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}.groups button i{width:10px;height:10px;border-radius:50%}.groups button[aria-pressed=true]{border-color:#fff;background:rgba(255,255,255,.1)}
+@media (max-width:900px){.mapw{grid-template-columns:minmax(0,1fr)}.map{height:640px}.mapinfo{border-left:0;border-top:1px solid var(--line);min-height:220px;justify-content:flex-start}}
+</style>
+<section class="band" id="mapa">
+<div class="wrap">
+<div class="sh c"><span class="node"></span><span class="kick"><span data-l=pt>system design</span><span data-l=en>system design</span></span>
+<h2><span data-l=pt>O mapa do que construímos</span><span data-l=en>A map of what we built</span></h2>
+<p><span data-l=pt>Cada ponto é uma peça real dos sistemas em que trabalhei: apps, white label, pipeline, Server-Driven UI, IA e infraestrutura. Parte foi trabalho de time; o ramo de IA foi criado por mim. Passe o mouse ou toque para ver como tudo se liga.</span><span data-l=en>Every point is a real piece of the systems I have worked on: apps, white label, pipeline, Server-Driven UI, AI and infrastructure. Some of it was team work; the AI branch is the part I created. Hover or tap to see how it all connects.</span></p></div>
+<div class="groups" id="mapGroups"></div>
+<div class="mapw rv">
+<div class="map" id="map"><canvas id="mapc" aria-label="Mapa interativo da arquitetura"></canvas></div>
+<div class="mapinfo" id="mapInfo" aria-live="polite"><span class="kick" id="miK"></span><h3 id="miT"></h3><p id="miD"></p><div class="nb" id="miN"></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--card);width:max-content;max-width:100%;margin:0 auto 28px;scrollbar-width:none}
+.tabs button{flex:none;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:none;color:#C9C9D6;font:600 15px Inter,sans-serif;cursor:pointer;white-space:nowrap}.tabs button[aria-selected=true]{background:var(--vi);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:pin .5s ease}@keyframes pin{from{opacity:0;transform:translateY(14px)}}
+.lab{display:grid;grid-template-columns:300px minmax(0,1fr) minmax(0,1.15fr);gap:16px;align-items:start}.lab2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.pane{padding:22px}.pane h3{margin-bottom:6px}.pane>p{color:var(--mut);font-size:15px;margin-bottom:16px}
+.mini{width:250px;height:440px;margin:0 auto}.mini .scr{padding-top:40px}
+pre.code{margin:0;background:#05050A;border:1px solid var(--line);border-radius:16px;padding:16px;font:13px/1.65 'JetBrains Mono',monospace;color:#D4D4E0;overflow:auto;max-height:420px;position:relative}
+.kw{color:#C4B5FD}.ty{color:#93C5FD}.st{color:#FDE68A}.cm{color:#6B6B80}.fn{color:#86EFAC}
+.seg{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px}.seg button{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:#C9C9D6;font:600 14px Inter,sans-serif;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:#07070B}
+.pipe{display:flex;flex-direction:column;gap:10px}.pbox{border:1px solid var(--line);border-radius:16px;padding:14px;background:#101019;transition:all .3s}.pbox b{display:block}.pbox span{font:13px 'JetBrains Mono',monospace;color:var(--mut)}.pbox.hot{border-color:var(--vi2);box-shadow:0 0 30px rgba(167,139,250,.35);background:#1A1030}
+.arr{text-align:center;color:var(--mut);font-size:18px;line-height:1}
+.log{margin-top:14px;font:12px/1.7 'JetBrains Mono',monospace;color:var(--mut);max-height:120px;overflow:auto}
+.copy{position:absolute;top:10px;right:10px;min-height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:#14141D;color:#C9C9D6;font:600 12px Inter,sans-serif;cursor:pointer}
+.graph{position:relative;padding:8px 0}.graph svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.grow{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:34px;position:relative}.grow:last-child{margin-bottom:0}
+.pk{min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:#101019;color:var(--ink);font:500 13px 'JetBrains Mono',monospace;cursor:pointer;transition:all .25s}.pk.sel{background:var(--vi);border-color:var(--vi);color:#fff}.pk.dep{border-color:var(--vi2);color:var(--vi2)}.pk.dim{opacity:.35}
+.layers{display:flex;flex-direction:column;gap:10px}.layer{text-align:left;width:100%;border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:#101019;color:var(--ink);font:inherit;cursor:pointer;transition:all .3s}.layer b{font-size:17px}.layer span{display:block;font:13px 'JetBrains Mono',monospace;color:var(--mut);margin-top:4px}.layer.sel,.layer.hot{border-color:var(--vi2);background:#1A1030}.layer.hot{box-shadow:0 0 30px rgba(167,139,250,.35)}
+textarea.json{width:100%;min-height:330px;resize:vertical;background:#05050A;color:#D4D4E0;border:1px solid var(--line);border-radius:16px;padding:14px;font:13px/1.6 'JetBrains Mono',monospace}
+.err{color:var(--red);font-size:14px;min-height:20px;margin-top:8px}
+.sd-banner{border-radius:16px;padding:16px;color:#fff}.sd-chips{display:flex;flex-wrap:wrap;gap:6px}.sd-chips span{background:#1C1C27;border-radius:999px;padding:6px 10px}.sd-card{background:#14141D;border-radius:14px;padding:12px}.sd-btn{background:var(--vi);color:#fff;border-radius:999px;text-align:center;padding:11px;font-weight:600}.sd-text{font-weight:700}
+.ctrl{display:flex;flex-direction:column;gap:16px}.ctrl label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:8px}.ctrl input[type=text]{min-height:44px;background:#05050A;border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:0 12px;font:16px Inter,sans-serif}
+.sw{display:flex;gap:8px;flex-wrap:wrap}.sw button{width:44px;height:44px;border-radius:12px;border:2px solid transparent;cursor:pointer}.sw button[aria-pressed=true]{border-color:#fff}
+input[type=range]{width:100%;accent-color:var(--vi)}input[type=color]{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer}
+.steps5{display:flex;flex-direction:column;gap:6px;font:13px 'JetBrains Mono',monospace}.steps5 div{color:var(--mut);transition:color .3s}.steps5 div.ok{color:var(--gr)}.steps5 div.run{color:#FDE68A}
+.sdx{margin:14px 0 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:14px}.sdx li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:2px 12px}.sdx li::before{content:counter(s);grid-row:span 2;width:32px;height:32px;border-radius:50%;background:rgba(124,58,237,.22);color:var(--vi2);display:grid;place-items:center;font:600 14px 'JetBrains Mono',monospace}.sdx li>span{color:var(--mut);font-size:15px}
+@media (max-width:1060px){.lab{grid-template-columns:1fr}.lab2{grid-template-columns:1fr}}
+</style>
+<section class="band" id="lab">
+<div class="wrap">
+<div class="sh c"><span class="node"></span><span class="kick">Flutter Lab</span>
+<h2><span data-l=pt>Mexa nas peças</span><span data-l=en>Play with the parts</span></h2>
+<p><span data-l=pt>Cinco conceitos que uso todo dia, em demos que você pode testar. Clique, edite, quebre.</span><span data-l=en>Five concepts I use every day, as demos you can try. Click, edit, break things.</span></p></div>
+
+<div class="tabs" role="tablist" aria-label="Lab">
+<button role="tab" aria-selected="true" aria-controls="t-state" id="b-state">State</button>
+<button role="tab" aria-selected="false" aria-controls="t-mod" id="b-mod"><span data-l=pt>App modular</span><span data-l=en>Modular app</span></button>
+<button role="tab" aria-selected="false" aria-controls="t-clean" id="b-clean">Clean Architecture</button>
+<button role="tab" aria-selected="false" aria-controls="t-sdui" id="b-sdui">Server-Driven UI</button>
+<button role="tab" aria-selected="false" aria-controls="t-wl" id="b-wl">White label</button>
+</div>
+
+<div class="panel on" id="t-state" role="tabpanel" aria-labelledby="b-state">
+<div class="lab">
+<div class="card pane">
+<div class="phone mini"><div class="scr" id="stPhone">
+<b style="font-size:14px"><span data-l=pt>Enviar Pix</span><span data-l=en>Send Pix</span></b>
+<div class="row"><span class="mut"><span data-l=pt>Para</span><span data-l=en>To</span></span><b>Maria S.</b></div>
+<div style="text-align:center;padding:18px 0"><div class="disp" style="font-size:36px">R$ 50,00</div></div>
+<div id="stView" style="flex:1;display:grid;place-items:center;text-align:center"></div>
+<div class="sd-btn" id="stBtnUi" style="opacity:.95"><span data-l=pt>Confirmar</span><span data-l=en>Confirm</span></div>
+</div></div>
+</div>
+<div class="card pane">
+<h3><span data-l=pt>Event → Bloc → State</span><span data-l=en>Event → Bloc → State</span></h3>
+<p><span data-l=pt>A UI só dispara eventos e desenha estados. A regra mora no Bloc, testável sem tela.</span><span data-l=en>The UI only fires events and draws states. Logic lives in the Bloc, testable without a screen.</span></p>
+<div class="pipe">
+<div class="pbox" id="pE"><b>Event</b><span id="pEv">—</span></div><div class="arr">↓</div>
+<div class="pbox" id="pB"><b>PixBloc</b><span>on&lt;PixSent&gt; → SendPixUseCase</span></div><div class="arr">↓</div>
+<div class="pbox" id="pS"><b>State</b><span id="pSv">PixIdle</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px">
+<button class="btn sm pri" type="button" id="stOk"><span data-l=pt>Enviar Pix</span><span data-l=en>Send Pix</span></button>
+<button class="btn sm" type="button" id="stFail"><span data-l=pt>Simular erro</span><span data-l=en>Simulate error</span></button>
+<button class="btn sm" type="button" id="stReset">Reset</button>
+</div>
+<div class="log" id="stLog" aria-live="polite"></div>
+</div>
+<div class="card pane">
+<h3><span data-l=pt>O mesmo fluxo, 3 jeitos</span><span data-l=en>Same flow, 3 ways</span></h3>
+<p><span data-l=pt>Uso BLoC, Riverpod e GetX em produção. A escolha depende do time e do app.</span><span data-l=en>I've used BLoC, Riverpod and GetX in production. The pick depends on the team and the app.</span></p>
+<div class="seg" id="codeSeg"><button type="button" aria-pressed="true" data-c="bloc">BLoC</button><button type="button" aria-pressed="false" data-c="riv">Riverpod</button><button type="button" aria-pressed="false" data-c="getx">GetX</button></div>
+<pre class="code" data-code="bloc"><button class="copy" type="button">Copy</button><code><span class="kw">sealed class</span> <span class="ty">PixEvent</span> {}
+<span class="kw">final class</span> <span class="ty">PixSent</span> <span class="kw">extends</span> <span class="ty">PixEvent</span> {
+  <span class="ty">PixSent</span>(<span class="kw">this</span>.amount);
+  <span class="kw">final</span> <span class="ty">double</span> amount;
+}
+
+<span class="kw">sealed class</span> <span class="ty">PixState</span> {}
+<span class="kw">final class</span> <span class="ty">PixIdle</span> <span class="kw">extends</span> <span class="ty">PixState</span> {}
+<span class="kw">final class</span> <span class="ty">PixLoading</span> <span class="kw">extends</span> <span class="ty">PixState</span> {}
+<span class="kw">final class</span> <span class="ty">PixSuccess</span> <span class="kw">extends</span> <span class="ty">PixState</span> {}
+<span class="kw">final class</span> <span class="ty">PixFailure</span> <span class="kw">extends</span> <span class="ty">PixState</span> {
+  <span class="ty">PixFailure</span>(<span class="kw">this</span>.message);
+  <span class="kw">final</span> <span class="ty">String</span> message;
+}
+
+<span class="kw">class</span> <span class="ty">PixBloc</span> <span class="kw">extends</span> <span class="ty">Bloc</span>&lt;<span class="ty">PixEvent</span>, <span class="ty">PixState</span>&gt; {
+  <span class="ty">PixBloc</span>(<span class="kw">this</span>._sendPix) : <span class="kw">super</span>(<span class="ty">PixIdle</span>()) {
+    <span class="fn">on</span>&lt;<span class="ty">PixSent</span>&gt;((event, emit) <span class="kw">async</span> {
+      <span class="fn">emit</span>(<span class="ty">PixLoading</span>());
+      <span class="kw">final</span> result = <span class="kw">await</span> <span class="fn">_sendPix</span>(event.amount);
+      result.<span class="fn">fold</span>(
+        (failure) =&gt; <span class="fn">emit</span>(<span class="ty">PixFailure</span>(failure.message)),
+        (_) =&gt; <span class="fn">emit</span>(<span class="ty">PixSuccess</span>()),
+      );
+    });
+  }
+  <span class="kw">final</span> <span class="ty">SendPixUseCase</span> _sendPix;
+}</code></pre>
+<pre class="code" data-code="riv" hidden><button class="copy" type="button">Copy</button><code><span class="cm">// Riverpod 2 + code generation</span>
+<span class="fn">@riverpod</span>
+<span class="kw">class</span> <span class="ty">PixController</span> <span class="kw">extends</span> <span class="ty">_$PixController</span> {
+  <span class="fn">@override</span>
+  <span class="ty">AsyncValue</span>&lt;<span class="kw">void</span>&gt; <span class="fn">build</span>() =&gt; <span class="kw">const</span> <span class="ty">AsyncData</span>(<span class="kw">null</span>);
+
+  <span class="ty">Future</span>&lt;<span class="kw">void</span>&gt; <span class="fn">send</span>(<span class="ty">double</span> amount) <span class="kw">async</span> {
+    state = <span class="kw">const</span> <span class="ty">AsyncLoading</span>();
+    state = <span class="kw">await</span> <span class="ty">AsyncValue</span>.<span class="fn">guard</span>(
+      () =&gt; ref.<span class="fn">read</span>(sendPixUseCaseProvider).<span class="fn">call</span>(amount),
+    );
+  }
+}
+
+<span class="cm">// na UI</span>
+<span class="kw">final</span> pix = ref.<span class="fn">watch</span>(pixControllerProvider);
+<span class="kw">return</span> pix.<span class="fn">when</span>(
+  data: (_) =&gt; <span class="kw">const</span> <span class="ty">PixForm</span>(),
+  loading: () =&gt; <span class="kw">const</span> <span class="ty">Loader</span>(),
+  error: (e, _) =&gt; <span class="ty">ErrorView</span>(e),
+);</code></pre>
+<pre class="code" data-code="getx" hidden><button class="copy" type="button">Copy</button><code><span class="kw">enum</span> <span class="ty">PixStatus</span> { idle, loading, success, failure }
+
+<span class="kw">class</span> <span class="ty">PixController</span> <span class="kw">extends</span> <span class="ty">GetxController</span> {
+  <span class="ty">PixController</span>(<span class="kw">this</span>._sendPix);
+  <span class="kw">final</span> <span class="ty">SendPixUseCase</span> _sendPix;
+
+  <span class="kw">final</span> status = <span class="ty">PixStatus</span>.idle.obs;
+
+  <span class="ty">Future</span>&lt;<span class="kw">void</span>&gt; <span class="fn">send</span>(<span class="ty">double</span> amount) <span class="kw">async</span> {
+    status.value = <span class="ty">PixStatus</span>.loading;
+    <span class="kw">final</span> result = <span class="kw">await</span> <span class="fn">_sendPix</span>(amount);
+    status.value = result.<span class="fn">isRight</span>()
+        ? <span class="ty">PixStatus</span>.success
+        : <span class="ty">PixStatus</span>.failure;
+  }
+}
+
+<span class="cm">// na UI</span>
+<span class="ty">Obx</span>(() =&gt; <span class="ty">PixView</span>(status: controller.status.value));</code></pre>
+</div>
+</div>
+</div>
+
+<div class="panel" id="t-mod" role="tabpanel" aria-labelledby="b-mod">
+<div class="lab2">
+<div class="card pane">
+<h3><span data-l=pt>Clique em um pacote</span><span data-l=en>Click a package</span></h3>
+<p><span data-l=pt>Monorepo com Melos: cada caixa é um pacote Dart. As setas são dependências — sempre de cima para baixo, nunca o contrário.</span><span data-l=en>A Melos monorepo: each box is a Dart package. Arrows are dependencies — always top-down, never the other way.</span></p>
+<div class="graph" id="graph">
+<svg id="gsvg" aria-hidden="true"></svg>
+<div class="grow"><button class="pk" type="button" data-p="app_a">app_parceiro_a</button><button class="pk" type="button" data-p="app_b">app_parceiro_b</button><button class="pk" type="button" data-p="app_n">app_… (+200)</button></div>
+<div class="grow"><button class="pk" type="button" data-p="blueprint">blueprint</button></div>
+<div class="grow"><button class="pk" type="button" data-p="f_pix">feature_pix</button><button class="pk" type="button" data-p="f_ext">feature_extrato</button><button class="pk" type="button" data-p="f_card">feature_cartoes</button><button class="pk" type="button" data-p="f_ag">feature_agents</button></div>
+<div class="grow"><button class="pk" type="button" data-p="core">core</button><button class="pk" type="button" data-p="ds">design_system</button></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="card pane" aria-live="polite"><span class="kick" id="mName">blueprint</span><h3 id="mTitle" style="margin:8px 0"></h3><p id="mBody" class="mut" style="margin:0"></p></div>
+<pre class="code"><button class="copy" type="button">Copy</button><code><span class="cm"># melos.yaml</span>
+<span class="yk">name:</span> bmp_mobile
+<span class="yk">packages:</span>
+  - apps/**
+  - packages/**
+  - features/**
+<span class="yk">scripts:</span>
+  <span class="yk">analyze:</span> melos exec -- flutter analyze
+  <span class="yk">test:</span> melos exec --dir-exists=test -- flutter test
+  <span class="yk">build:partner:</span> melos exec --scope=<span class="st">"app_*"</span> -- flutter build appbundle</code></pre>
+</div>
+</div>
+</div>
+
+<div class="panel" id="t-clean" role="tabpanel" aria-labelledby="b-clean">
+<div class="lab2">
+<div class="card pane">
+<h3><span data-l=pt>Três camadas, uma direção</span><span data-l=en>Three layers, one direction</span></h3>
+<p><span data-l=pt>Clique numa camada ou siga uma requisição de Pix atravessando o app.</span><span data-l=en>Click a layer or follow a Pix request through the app.</span></p>
+<div class="layers">
+<button class="layer sel" type="button" data-y="0"><b>Presentation</b><span>Widgets · Bloc · ViewModels</span></button>
+<div class="arr">↓ ↑</div>
+<button class="layer" type="button" data-y="1"><b>Domain</b><span>Entities · UseCases · Repository (contratos)</span></button>
+<div class="arr">↓ ↑</div>
+<button class="layer" type="button" data-y="2"><b>Data</b><span>RepositoryImpl · DataSources · DTOs · API</span></button>
+</div>
+<button class="btn sm pri" type="button" id="cleanRun" style="margin-top:16px"><span data-l=pt>Seguir uma requisição</span><span data-l=en>Follow a request</span></button>
+<div class="log" id="cleanLog" aria-live="polite"></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="card pane"><h3 id="cTitle"></h3><p id="cBody" class="mut" style="margin:6px 0 0"></p></div>
+<pre class="code"><button class="copy" type="button">Copy</button><code><span class="cm">// domain/usecases/send_pix_usecase.dart</span>
+<span class="kw">class</span> <span class="ty">SendPixUseCase</span> {
+  <span class="kw">const</span> <span class="ty">SendPixUseCase</span>(<span class="kw">this</span>._repository);
+  <span class="kw">final</span> <span class="ty">PixRepository</span> _repository; <span class="cm">// contrato do domínio</span>
+
+  <span class="ty">Future</span>&lt;<span class="ty">Either</span>&lt;<span class="ty">Failure</span>, <span class="ty">Receipt</span>&gt;&gt; <span class="fn">call</span>(<span class="ty">PixTransfer</span> t) {
+    <span class="kw">if</span> (t.amount &lt;= <span class="st">0</span>) {
+      <span class="kw">return</span> <span class="ty">Future</span>.<span class="fn">value</span>(<span class="ty">Left</span>(<span class="ty">InvalidAmount</span>()));
+    }
+    <span class="kw">return</span> _repository.<span class="fn">send</span>(t);
+  }
+}
+
+<span class="cm">// data/repositories/pix_repository_impl.dart</span>
+<span class="kw">class</span> <span class="ty">PixRepositoryImpl</span> <span class="kw">implements</span> <span class="ty">PixRepository</span> {
+  <span class="ty">PixRepositoryImpl</span>(<span class="kw">this</span>._api);
+  <span class="kw">final</span> <span class="ty">PixRemoteDataSource</span> _api;
+
+  <span class="fn">@override</span>
+  <span class="ty">Future</span>&lt;<span class="ty">Either</span>&lt;<span class="ty">Failure</span>, <span class="ty">Receipt</span>&gt;&gt; <span class="fn">send</span>(<span class="ty">PixTransfer</span> t) <span class="kw">async</span> {
+    <span class="kw">try</span> {
+      <span class="kw">final</span> dto = <span class="kw">await</span> _api.<span class="fn">post</span>(<span class="ty">PixRequestDto</span>.<span class="fn">from</span>(t));
+      <span class="kw">return</span> <span class="ty">Right</span>(dto.<span class="fn">toEntity</span>());
+    } <span class="kw">on</span> <span class="ty">ApiException</span> <span class="kw">catch</span> (e) {
+      <span class="kw">return</span> <span class="ty">Left</span>(<span class="ty">ServerFailure</span>(e.message));
+    }
+  }
+}</code></pre>
+</div>
+</div>
+</div>
+
+<div class="panel" id="t-sdui" role="tabpanel" aria-labelledby="b-sdui">
+<div class="lab">
+<div class="card pane"><div class="phone mini"><div class="scr" id="sdOut"></div></div></div>
+<div class="card pane" style="grid-column:span 2">
+<h3><span data-l=pt>Edite o JSON, a tela muda</span><span data-l=en>Edit the JSON, the screen changes</span></h3>
+<p><span data-l=pt>É assim que uma Server-Driven UI funciona: o servidor descreve a tela, o app monta com componentes do Design System. Tipos aceitos: banner, text, chips, card, button.</span><span data-l=en>That's how Server-Driven UI works: the server describes the screen, the app builds it from Design System components. Supported types: banner, text, chips, card, button.</span></p>
+<div class="seg" id="sdPre"><button type="button" aria-pressed="true" data-p="0">Home</button><button type="button" aria-pressed="false" data-p="1"><span data-l=pt>Campanha</span><span data-l=en>Campaign</span></button><button type="button" aria-pressed="false" data-p="2"><span data-l=pt>Aviso</span><span data-l=en>Notice</span></button></div>
+<label for="sdJson" class="mut" style="font-size:14px;display:block;margin-bottom:6px">screen.json</label>
+<textarea class="json" id="sdJson" spellcheck="false"></textarea>
+<div class="err" id="sdErr" aria-live="polite"></div>
+</div>
+</div>
+<div class="lab2" style="margin-top:16px">
+<div class="card pane">
+<h3><span data-l=pt>Como uma Server-Driven UI funciona</span><span data-l=en>How Server-Driven UI works</span></h3>
+<ol class="sdx">
+<li><b><span data-l=pt>O servidor decide a tela</span><span data-l=en>The server decides the screen</span></b><span><span data-l=pt>Monta o JSON por parceiro, segmento ou campanha. Quem muda a tela é o back-end ou o Hub, não uma nova versão do app.</span><span data-l=en>It builds the JSON per partner, segment or campaign. The back-end or the Hub changes the screen, not a new app version.</span></span></li>
+<li><b><span data-l=pt>O app valida o contrato</span><span data-l=en>The app validates the contract</span></b><span><span data-l=pt>Cada resposta traz versão de schema. O app só renderiza o que entende e guarda a última tela válida em cache.</span><span data-l=en>Each response carries a schema version. The app only renders what it understands and caches the last valid screen.</span></span></li>
+<li><b><span data-l=pt>Um registro mapeia tipo → widget</span><span data-l=en>A registry maps type → widget</span></b><span><span data-l=pt>"banner", "card", "button"… cada tipo aponta para um componente do Design System, então toda tela segue a marca do parceiro.</span><span data-l=en>"banner", "card", "button"… each type points to a Design System component, so every screen follows the partner's brand.</span></span></li>
+<li><b><span data-l=pt>Ações viram navegação e eventos</span><span data-l=en>Actions become navigation and events</span></b><span><span data-l=pt>Botões carregam ações (deep link, abrir feature, registrar evento) que o app executa de forma controlada.</span><span data-l=en>Buttons carry actions (deep link, open feature, log event) that the app executes in a controlled way.</span></span></li>
+<li><b><span data-l=pt>Tipo desconhecido não quebra nada</span><span data-l=en>Unknown types never break the app</span></b><span><span data-l=pt>Componente novo em app antigo cai num fallback silencioso. Teste no JSON ao lado: troque um "type" por "xyz".</span><span data-l=en>A new component on an old app falls back silently. Try it in the JSON: change a "type" to "xyz".</span></span></li>
+</ol>
+</div>
+<pre class="code"><button class="copy" type="button">Copy</button><code><span class="cm">// sdui/component_registry.dart</span>
+<span class="kw">typedef</span> <span class="ty">SduiBuilder</span> = <span class="ty">Widget</span> <span class="ty">Function</span>(<span class="ty">Map</span>&lt;<span class="ty">String</span>, <span class="kw">dynamic</span>&gt; props);
+
+<span class="kw">final</span> registry = &lt;<span class="ty">String</span>, <span class="ty">SduiBuilder</span>&gt;{
+  <span class="st">'banner'</span>: (p) =&gt; <span class="ty">DsBanner</span>(title: p[<span class="st">'title'</span>], subtitle: p[<span class="st">'subtitle'</span>]),
+  <span class="st">'card'</span>:   (p) =&gt; <span class="ty">DsCard</span>(title: p[<span class="st">'title'</span>], body: p[<span class="st">'body'</span>]),
+  <span class="st">'button'</span>: (p) =&gt; <span class="ty">DsButton</span>(
+        label: p[<span class="st">'label'</span>],
+        onTap: () =&gt; <span class="ty">SduiActions</span>.<span class="fn">run</span>(p[<span class="st">'action'</span>]),
+      ),
+};
+
+<span class="kw">class</span> <span class="ty">SduiScreen</span> <span class="kw">extends</span> <span class="ty">StatelessWidget</span> {
+  <span class="kw">const</span> <span class="ty">SduiScreen</span>({<span class="kw">required</span> <span class="kw">this</span>.schema, <span class="kw">super</span>.key});
+  <span class="kw">final</span> <span class="ty">ScreenSchema</span> schema;
+
+  <span class="fn">@override</span>
+  <span class="ty">Widget</span> <span class="fn">build</span>(<span class="ty">BuildContext</span> context) =&gt; <span class="ty">ListView</span>(
+        children: [
+          <span class="kw">for</span> (<span class="kw">final</span> c <span class="kw">in</span> schema.components)
+            registry[c.type]?.<span class="fn">call</span>(c.props) ?? <span class="kw">const</span> <span class="ty">SizedBox.shrink</span>(),
+        ],
+      );
+}</code></pre>
+</div>
+</div>
+
+<div class="panel" id="t-wl" role="tabpanel" aria-labelledby="b-wl">
+<div class="lab">
+<div class="card pane"><div class="phone mini" id="wb" style="--b:#7C3AED;--r:18px"><div class="scr" id="wbScr">
+<div class="wl-top"><span class="wl-lg" id="wbLogo" style="border-radius:calc(var(--r)*.55)">N</span><b id="wbName" style="font-size:14px">Nova Conta</b></div>
+<div class="wl-bal" style="border-radius:var(--r)"><span style="opacity:.85"><span data-l=pt>Saldo disponível</span><span data-l=en>Available balance</span></span><b>R$ ••••••</b></div>
+<div class="wl-acts"><span style="border-radius:calc(var(--r)*.7)"><i></i>Pix</span><span style="border-radius:calc(var(--r)*.7)"><i></i><span data-l=pt>Pagar</span><span data-l=en>Pay</span></span><span style="border-radius:calc(var(--r)*.7)"><i></i><span data-l=pt>Cartões</span><span data-l=en>Cards</span></span><span style="border-radius:calc(var(--r)*.7)"><i></i><span data-l=pt>Extrato</span><span data-l=en>History</span></span></div>
+<div class="wl-li" style="border-radius:calc(var(--r)*.8)"><i></i><span><u style="width:70%"></u><u style="width:40%"></u></span></div>
+<div class="wl-li" style="border-radius:calc(var(--r)*.8)"><i></i><span><u style="width:60%"></u><u style="width:30%"></u></span></div>
+<div class="sd-btn" style="margin-top:auto;background:var(--b);border-radius:var(--r)"><span data-l=pt>Abrir conta</span><span data-l=en>Open account</span></div>
+</div></div></div>
+<div class="card pane ctrl">
+<h3><span data-l=pt>Crie o app nº 201</span><span data-l=en>Create app #201</span></h3>
+<label><span data-l=pt>Nome do parceiro</span><span data-l=en>Partner name</span><input type="text" id="wbIn" value="Nova Conta" maxlength="22" autocomplete="off"></label>
+<div><span class="mut" style="font-size:14px"><span data-l=pt>Cor da marca</span><span data-l=en>Brand color</span></span><div class="sw" id="wbSw" style="margin-top:8px"></div></div>
+<label><span data-l=pt>Arredondamento</span><span data-l=en>Corner radius</span><input type="range" id="wbR" min="4" max="28" value="18"></label>
+<button class="btn pri" type="button" id="wbGo"><span data-l=pt>Gerar build</span><span data-l=en>Generate build</span></button>
+<div class="steps5" id="wbSteps" aria-live="polite"></div>
+</div>
+<div class="card pane"><h3><span data-l=pt>Config gerada</span><span data-l=en>Generated config</span></h3><p><span data-l=pt>Cada parceiro é só configuração. O código é o mesmo.</span><span data-l=en>Each partner is just configuration. The code is the same.</span></p><pre class="code"><button class="copy" type="button">Copy</button><code id="wbCfg"></code></pre></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.lg-vexa{background:#fff url(data:image/webp;base64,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) center/cover}
+.lg-loc{background:#1B6B2F url(data:image/webp;base64,UklGRqYCAABXRUJQVlA4IJoCAABwEQCdASpwAHAAPjEUh0OiIQogEAGCWMA1uHafleplcl/Kr8gOo/3jjCHLdKjwM+pv5gP2A/QDggOoo9AD9JetV/cj9bvaHzS+Yq5kD8a8lHNr/Hj9LewH+o4kFnU7Kj1ThnbdFf0E/wlB+zKV2Vuz1+A+Fl+wGzyKkbWP4M+sxjHDC7ZpGDp9AfGnB6kGnVOzMnQAAP75qOux+MF+xmV9I/jeAAL7gC6sVWMzbJBA+10z6aIF/GJc/Qq8vv8Y0mo/P2OAcRdY+GJiLZ3pIcTQkfglW4V+vqnNbxhQ27+cGucQbib8nJf9l+f1QQJ8khqdPwxPac0wLA+ZbW7wmRX3TcHmoPYP8O2IL6e5/r5PGKNA5HeBVt1VZ2T260HHGVawiFky70hNj0Q8GW0qPVPqWhRlM+nEf55U0BgPidO4Qf/l/47Emy+KUCOGS6Xt/2K7k9/wyH+r/+mNWE9H9nJDEe+SzozKgrvURe/e0g/9uTPVH4h7FAA0GZ7tbTJMPHQsnHwy17JGT5OvrHpaf2hOh/3GIj8MlwqsT/cuOU3oyBtIuEv0Rh8Vt8PJv24lwDbneVd1s/RKjRfvGXca7w1GOImAT8Hwi59R+SR0I/58A29Re9NW7wTZqHgb9MC8PaO8vg47ZTugMExr+wh/fmsrsv5K8yU8yJ55j8efH5TcgHtIjzgyzpa0UgbUf1X4IVYgKXM7hsXq1yP22xS7VK2wAGzfDwHQIAjxH9Sb7Yez8T/8LcBqaw3tvYddVcoHCyd/5K8i3YPQRSHPjsVZpnfQ24d2I9cQFRl9SPVqcKJzhQ2IEJS/wx4ZrpFyZ9UUaa/xWNfBF336vaJRWRpoDHa22DECDPkAjWLBHq9oCRWKF+fem9FBTYAAAAA=) center/cover}
+.tl{position:relative;display:flex;flex-direction:column;gap:18px;max-width:1000px}
+.job{position:relative;padding-left:56px}.job>.node{position:absolute;left:0;top:34px}
+.job .card{padding:clamp(22px,3vw,32px);display:flex;gap:20px;flex-wrap:wrap;transition:translate .35s,border-color .35s}.job .card:hover{translate:6px 0;border-color:rgba(167,139,250,.45)}
+.logo{width:56px;height:56px;flex:none;border-radius:16px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}.when{align-self:flex-start;white-space:nowrap;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;background:rgba(255,255,255,.06);color:#D4D4E0}.when.now{background:rgba(74,222,128,.12);color:#86EFAC}
+.job ul{margin:14px 0 0;padding-left:18px;color:#C9C9D6;display:flex;flex-direction:column;gap:6px}
+@media (max-width:600px){.job{padding-left:34px}.job>.node{width:14px;height:14px}}
+</style>
+<section class="band" id="exp">
+<div class="wrap">
+<div class="sh"><span class="node"></span><span class="kick">2019 — 2026</span>
+<h2><span data-l=pt>Experiência</span><span data-l=en>Experience</span></h2>
+<p><span data-l=pt>De automação de processos a apps em escala e agentes de IA.</span><span data-l=en>From process automation to apps at scale and AI agents.</span></p></div>
+<div class="tl">
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo" style="background:#1E40AF">BMP</span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Desenvolvedor Flutter Pleno · IA Generativa</span><span data-l=en>Mid-level Flutter Developer · Generative AI</span></h3><div class="mut"><span data-l=pt>BMP · Fintech de Banking as a Service · Remoto</span><span data-l=en>BMP · Banking as a Service fintech · Remote</span></div></div><span class="when now"><span data-l=pt>out. 2026 — atual</span><span data-l=en>Oct 2026 — present</span></span></div>
+<ul><li><span data-l=pt>Promovido para assumir, além dos apps white label, a frente de IA Generativa da empresa</span><span data-l=en>Promoted to lead the company's Generative AI front on top of the white-label apps</span></li>
+<li><span data-l=pt>Criei o BMP Agents: agentes em C# (.NET) com Amazon Bedrock, integrados ao BFF e ao back-end via gateway</span><span data-l=en>Built BMP Agents: C# (.NET) agents on Amazon Bedrock, integrated with the BFF and back-end via a gateway</span></li>
+<li><span data-l=pt>Criei a base de conhecimento consumida por skills do Claude: migração do app para o novo Design System e review automático de PRs</span><span data-l=en>Created the knowledge base consumed by Claude skills: migrating the app to the new Design System and automated PR reviews</span></li></ul></div></div></div>
+
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo" style="background:#1E40AF">BMP</span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Desenvolvedor Flutter · Engenheiro Mobile</span><span data-l=en>Flutter Developer · Mobile Engineer</span></h3><div class="mut"><span data-l=pt>BMP · Remoto</span><span data-l=en>BMP · Remote</span></div></div><span class="when"><span data-l=pt>set. 2025 — out. 2026</span><span data-l=en>Sep 2025 — Oct 2026</span></span></div>
+<ul><li><span data-l=pt>No time da plataforma white label: mais de 200 apps publicados e gerenciados pelo Hub</span><span data-l=en>On the white-label platform team: 200+ apps published and managed through the Hub</span></li>
+<li><span data-l=pt>Pix MED, CSAT, Server-Driven UI, Remote Config e feature flags</span><span data-l=en>Pix MED, CSAT, Server-Driven UI, Remote Config and feature flags</span></li>
+<li><span data-l=pt>Contribuí com a arquitetura modular (Design System, Core, Blueprint) e os pipelines de CI/CD</span><span data-l=en>Contributed to the modular architecture (Design System, Core, Blueprint) and the CI/CD pipelines</span></li></ul></div></div></div>
+
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo lg-vexa" role="img" aria-label="Vexa Soluções"></span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Desenvolvedor Mobile (Flutter)</span><span data-l=en>Mobile Developer (Flutter)</span></h3><div class="mut"><span data-l=pt>Vexa Soluções · Temporário · Remoto</span><span data-l=en>Vexa Soluções · Contract · Remote</span></div></div><span class="when"><span data-l=pt>ago. 2025 — set. 2025</span><span data-l=en>Aug 2025 — Sep 2025</span></span></div>
+<ul><li><span data-l=pt>Reescrevi o projeto do zero com arquitetura escalável em BLoC e Clean Code</span><span data-l=en>Rewrote the project from scratch with a scalable BLoC architecture and Clean Code</span></li>
+<li><span data-l=pt>Toda a interface e a regra de negócio em Dart; app PriJorge na Google Play</span><span data-l=en>All UI and business logic in Dart; PriJorge app live on Google Play</span></li></ul></div></div></div>
+
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo" style="background:#27272A">C1</span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Desenvolvedor de Aplicativos Flutter</span><span data-l=en>Flutter App Developer</span></h3><div class="mut"><span data-l=pt>CodeOne Software · Remoto</span><span data-l=en>CodeOne Software · Remote</span></div></div><span class="when"><span data-l=pt>out. 2023 — jul. 2025</span><span data-l=en>Oct 2023 — Jul 2025</span></span></div>
+<ul><li><span data-l=pt>Ciclo completo de apps Flutter para iOS e Android, da concepção à entrega</span><span data-l=en>Full lifecycle of Flutter apps for iOS and Android, from concept to delivery</span></li>
+<li><span data-l=pt>Design System, Clean Architecture, APIs REST e Firebase</span><span data-l=en>Design System, Clean Architecture, REST APIs and Firebase</span></li>
+<li><span data-l=pt>Projetos internacionais, com comunicação em inglês</span><span data-l=en>International projects, working in English</span></li></ul></div></div></div>
+
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo lg-loc" role="img" aria-label="Localiza&amp;Co"></span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Desenvolvedor de Software I</span><span data-l=en>Software Developer I</span></h3><div class="mut">Localiza&amp;Co · Belo Horizonte</div></div><span class="when"><span data-l=pt>dez. 2020 — mai. 2024</span><span data-l=en>Dec 2020 — May 2024</span></span></div>
+<ul><li><span data-l=pt>Sistemas corporativos em C# (.NET Core), Dart/Flutter e APIs REST na maior locadora da América Latina</span><span data-l=en>Enterprise systems in C# (.NET Core), Dart/Flutter and REST APIs at Latin America's largest car rental company</span></li>
+<li><span data-l=pt>Monitoramento com Kafka, Datadog, AppDynamics e Zabbix; Azure, Kubernetes, Docker e AWS EKS</span><span data-l=en>Monitoring with Kafka, Datadog, AppDynamics and Zabbix; Azure, Kubernetes, Docker and AWS EKS</span></li></ul></div></div></div>
+
+<div class="job"><span class="node"></span><div class="card rv"><span class="logo lg-loc" role="img" aria-label="Localiza&amp;Co"></span><div style="flex:1 1 380px">
+<div class="jh"><div><h3><span data-l=pt>Assistente administrativo</span><span data-l=en>Administrative Assistant</span></h3><div class="mut">Localiza&amp;Co · Belo Horizonte</div></div><span class="when"><span data-l=pt>mai. 2019 — dez. 2020</span><span data-l=en>May 2019 — Dec 2020</span></span></div>
+<ul><li><span data-l=pt>Automações que transformaram tarefas de até um mês em poucos minutos</span><span data-l=en>Automations that turned month-long tasks into a few minutes</span></li></ul></div></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.proj .card{padding:28px;display:flex;flex-direction:column;gap:14px;text-decoration:none;transition:translate .35s,border-color .35s}.proj .card:hover{translate:0 -6px;border-color:rgba(167,139,250,.5)}
+.feat{grid-column:1/-1;display:grid!important;grid-template-columns:minmax(0,1.3fr) auto;align-items:center;gap:40px!important;background:linear-gradient(135deg,#1B0B3A,#0E0E18 60%)!important;border-color:rgba(167,139,250,.3)!important}
+.wa{width:250px;height:460px;background:#0B141A}.wa .scr{gap:8px}.wb{max-width:84%;border-radius:12px;padding:8px 10px;line-height:1.4}.wb.in{align-self:flex-start;background:#1F2C33}.wb.out{align-self:flex-end;background:#005C4B}
+@media (max-width:900px){.proj{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .wa{margin:0 auto}}
+</style>
+<section class="band" id="projetos">
+<div class="wrap">
+<div class="sh r"><span class="node"></span><span class="kick"><span data-l=pt>produtos</span><span data-l=en>products</span></span>
+<h2><span data-l=pt>Projetos</span><span data-l=en>Projects</span></h2>
+<p><span data-l=pt>O que criei e o que ajudei a construir.</span><span data-l=en>What I created and what I helped build.</span></p></div>
+<div class="proj">
+<a class="card feat rv" href="https://impulsify.com.br">
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="logo" style="background:#6D28D9">I</span><span class="pill"><span data-l=pt>Fundador · jan. 2026 — atual</span><span data-l=en>Founder · Jan 2026 — present</span></span></div>
+<h3 class="disp" style="font-size:clamp(40px,5vw,68px)">Impulsify ↗</h3>
+<p style="font-size:18px;color:#C9C9D6"><span data-l=pt>SaaS multi-tenant que transforma o WhatsApp em canal de atendimento e vendas com IA, para lojas, clínicas, oficinas, imobiliárias e autônomos.</span><span data-l=en>A multi-tenant SaaS that turns WhatsApp into an AI-powered sales and support channel for shops, clinics, garages, real estate agencies and freelancers.</span></p>
+<ul style="margin:0;padding-left:18px;color:#C9C9D6;display:flex;flex-direction:column;gap:6px">
+<li><span data-l=pt>App Flutter em monorepo com Melos: 20 features, Riverpod e Design System próprio</span><span data-l=en>Flutter app in a Melos monorepo: 20 features, Riverpod and its own Design System</span></li>
+<li><span data-l=pt>Node.js + TypeScript, PostgreSQL, Redis, filas, Docker, GitHub Actions; painel em React</span><span data-l=en>Node.js + TypeScript, PostgreSQL, Redis, queues, Docker, GitHub Actions; React dashboard</span></li>
+<li><span data-l=pt>OpenAI, DeepSeek, Groq, Ollama e Whisper; Meta Cloud API; Shopify, Nuvemshop, Yampi e Bling</span><span data-l=en>OpenAI, DeepSeek, Groq, Ollama and Whisper; Meta Cloud API; Shopify, Nuvemshop, Yampi and Bling</span></li>
+<li><span data-l=pt>Auditoria de ~29 mil linhas: isolamento por tenant, RBAC, AES-256-GCM, idempotência e backup validado</span><span data-l=en>Audited ~29k lines: tenant isolation, RBAC, AES-256-GCM, idempotency and validated backups</span></li>
+</ul>
+</div>
+<div class="phone wa fl"><div class="scr">
+<div style="display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:1px solid #1F2C33"><span style="width:28px;height:28px;border-radius:50%;background:#25D366"></span><span><b><span data-l=pt>Loja da Bia</span><span data-l=en>Bia's Store</span></b><br><span style="font-size:11px;color:#8696A0"><span data-l=pt>IA respondendo</span><span data-l=en>AI replying</span></span></span></div>
+<div class="wb in"><span data-l=pt>Oi! Ainda tem o tênis 38 em preto?</span><span data-l=en>Hi! Still have the black sneakers in size 38?</span></div>
+<div class="wb out"><span data-l=pt>Tem sim! Quer que eu separe e mande o link de pagamento?</span><span data-l=en>We do! Want me to hold them and send a payment link?</span></div>
+<div class="wb in">🎤 0:07</div>
+<div class="wb out"><span data-l=pt>Pedido criado ✓ Chega em 2 dias úteis.</span><span data-l=en>Order placed ✓ Arrives in 2 business days.</span></div>
+<div style="margin-top:auto;background:#1F2C33;border-radius:999px;padding:10px 14px;color:#8696A0"><span data-l=pt>Mensagem</span><span data-l=en>Message</span></div>
+</div></div>
+</a>
+<a class="card rv" href="#entregas"><span class="logo" style="background:#1E40AF">BMP</span><h3><span data-l=pt>Plataforma white label</span><span data-l=en>White-label platform</span></h3><p class="mut"><span data-l=pt>Trabalho de time: +200 apps de parceiros a partir de uma base Flutter, com Hub, Remote Config, feature flags e publicação por pipeline.</span><span data-l=en>Team effort: 200+ partner apps from one Flutter codebase, with a Hub, Remote Config, feature flags and pipeline releases.</span></p><span class="kick" style="margin-top:auto">→ <span data-l=pt>Entregas</span><span data-l=en>Deliveries</span></span></a>
+<a class="card rv" href="#agents"><span class="logo orb v" style="border-radius:50%"></span><h3>BMP Agents</h3><p class="mut"><span data-l=pt>Criado por mim: back-end de agentes de IA em C# (.NET) com Amazon Bedrock, que consulta o app inteiro e responde com atalhos.</span><span data-l=en>Built by me: an AI agent back-end in C# (.NET) on Amazon Bedrock that queries the whole app and answers with shortcuts.</span></p><span class="kick" style="margin-top:auto">→ BMP Agents</span></a>
+<a class="card rv" href="https://github.com/bernardoxm"><span class="logo" style="background:#18181B;border:1px solid var(--line)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg></span><h3>GitHub ↗</h3><p class="mut"><span data-l=pt>Apps pessoais, estudos e código-fonte dos meus outros projetos em Flutter.</span><span data-l=en>Personal apps, studies and source code of my other Flutter projects.</span></p><span class="kick" style="margin-top:auto">github.com/bernardoxm</span></a>
+</div>
+</div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.sk .card{padding:24px}.sk h3{font-size:16px;color:var(--vi2);margin-bottom:8px}.sk p{color:#C9C9D6;font-size:16px}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px;margin-top:14px}.edu .card{padding:26px}
+.cr{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}.cr:last-child{border:0}.cr span:last-child{color:var(--mut);font-size:15px;white-space:nowrap}
+@media (max-width:900px){.sk{grid-template-columns:1fr}.edu{grid-template-columns:1fr}}
+</style>
+<section class="band" id="stack">
+<div class="wrap">
+<div class="sh c"><span class="node"></span><span class="kick">stack</span><h2><span data-l=pt>Ferramentas</span><span data-l=en>Toolbox</span></h2></div>
+<div class="sk">
+<div class="card rv"><h3>Mobile</h3><p>Flutter, Dart, iOS, Android, Flutter Web, Material 3, push notifications, <span data-l=pt>geolocalização</span><span data-l=en>geolocation</span>, App Store, Google Play</p></div>
+<div class="card rv"><h3><span data-l=pt>Arquitetura</span><span data-l=en>Architecture</span></h3><p>Clean Architecture, <span data-l=pt>modular, feature-first, monorepo com Melos</span><span data-l=en>modular, feature-first, Melos monorepo</span>, Design System, white label, multi-tenant, Server-Driven UI</p></div>
+<div class="card rv"><h3><span data-l=pt>Estado e DI</span><span data-l=en>State and DI</span></h3><p>BLoC, Riverpod, Provider, GetX, Streams</p></div>
+<div class="card rv"><h3><span data-l=pt>IA Generativa</span><span data-l=en>Generative AI</span></h3><p>Amazon Bedrock, <span data-l=pt>agentes de IA</span><span data-l=en>AI agents</span>, OpenAI, Gemini, DeepSeek, Groq, Ollama, Whisper</p></div>
+<div class="card rv"><h3><span data-l=pt>Back-end e dados</span><span data-l=en>Back-end and data</span></h3><p>C# (.NET Core), Node.js + TypeScript, REST, Swagger · MongoDB, PostgreSQL, Redis, SQL Server, Firestore</p></div>
+<div class="card rv"><h3><span data-l=pt>Cloud, DevOps e qualidade</span><span data-l=en>Cloud, DevOps and quality</span></h3><p>AWS, Azure, Firebase, Docker, Kubernetes, GitHub Actions, CI/CD · TDD, SOLID, code review · Datadog, Kafka</p></div>
+</div>
+<div class="edu">
+<div class="card rv" style="display:flex;flex-direction:column;gap:18px">
+<span class="kick"><span data-l=pt>formação e idiomas</span><span data-l=en>education and languages</span></span>
+<div><b><span data-l=pt>Tecnólogo em Análise e Desenvolvimento de Sistemas</span><span data-l=en>Associate Degree, Systems Analysis and Development</span></b><div class="mut" style="font-size:15px;margin-top:4px">Centro Universitário Una · 2018 — 2020</div></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill"><span data-l=pt>Português · nativo</span><span data-l=en>Portuguese · native</span></span><span class="pill"><span data-l=pt>Inglês · avançado</span><span data-l=en>English · advanced</span></span></div>
+</div>
+<div class="card rv">
+<span class="kick"><span data-l=pt>cursos e certificações</span><span data-l=en>courses and certifications</span></span>
+<div style="margin-top:10px">
+<div class="cr"><span><span data-l=pt>Git e GitHub do básico ao avançado</span><span data-l=en>Git and GitHub, basics to advanced</span></span><span>Udemy · 2025</span></div>
+<div class="cr"><span><span data-l=pt>Clean Code na Prática</span><span data-l=en>Clean Code in Practice</span></span><span>Udemy · 2025</span></div>
+<div class="cr"><span><span data-l=pt>Desenvolvimento Flutter Avançado</span><span data-l=en>Advanced Flutter Development</span></span><span>Udemy · 2025</span></div>
+<div class="cr"><span><span data-l=pt>Datadog · Documentando APIs REST</span><span data-l=en>Datadog · Documenting REST APIs</span></span><span>Udemy · 2025</span></div>
+<div class="cr"><span><span data-l=pt>Certificação Flutter</span><span data-l=en>Flutter Certification</span></span><span>Coodesh · 2024</span></div>
+<div class="cr"><span><span data-l=pt>Provider e Streams com BLoC</span><span data-l=en>Provider and Streams with BLoC</span></span><span>Alura · 2024</span></div>
+<div class="cr"><span>Flutter Bloc Essential Course</span><span>Udemy · 2024</span></div>
+<div class="cr"><span>Complete Flutter &amp; Dart Bootcamp</span><span>Cod3r · 2023</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.cta{position:relative;overflow:hidden;border-radius:40px;background:radial-gradient(120% 140% at 50% 0%,#4C1D95 0%,#1E1B4B 45%,#0B0B14 80%);border:1px solid rgba(167,139,250,.3);padding:clamp(44px,7vw,96px) 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+.cta h2{font-size:clamp(44px,8vw,120px)}.cta .lk{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+</style>
+<section class="band" id="contato" style="padding-bottom:40px">
+<div class="wrap">
+<div class="cta rv">
+<span class="node"></span>
+<span class="orb fl" aria-hidden="true" style="position:absolute;left:6%;bottom:40px;width:84px;height:84px"></span>
+<span class="orb r fl2" aria-hidden="true" style="position:absolute;right:8%;top:48px;width:56px;height:56px"></span>
+<h2><span data-l=pt>Vamos<br>conversar?</span><span data-l=en>Let's<br>talk</span></h2>
+<p style="max-width:560px;color:#DDD6FE;font-size:18px"><span data-l=pt>Disponível para remoto, híbrido ou presencial em Belo Horizonte, ou mudança para São Paulo.</span><span data-l=en>Open to remote, hybrid or on-site roles in Belo Horizonte, or relocation to São Paulo.</span></p>
+<div class="lk">
+<a class="btn" style="background:var(--ink);color:#07070B;border-color:var(--ink)" href="mailto:bernardomelofacu@gmail.com">bernardomelofacu@gmail.com</a>
+<button class="btn" type="button" id="copyMail"><span data-l=pt>Copiar e-mail</span><span data-l=en>Copy email</span></button>
+</div>
+<div class="lk" style="font-size:15px">
+<a class="btn sm" href="tel:+5531994147506">+55 31 99414-7506</a>
+<a class="btn sm" href="https://linkedin.com/in/bernardo-xmelo">LinkedIn ↗</a>
+<a class="btn sm" href="https://github.com/bernardoxm">GitHub ↗</a>
+<a class="btn sm" href="https://impulsify.com.br">Impulsify ↗</a>
+</div>
+</div>
+<footer style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:32px 4px 8px;font-size:15px" class="mut"><span>© 2026 Bernardo Melo</span><a href="#top" class="mut"><span data-l=pt>Voltar ao topo ↑</span><span data-l=en>Back to top ↑</span></a></footer>
+</div>
+</section>
+</div>
+
+<style>@keyframes spin{to{transform:rotate(360deg)}}.spin{width:42px;height:42px;border-radius:50%;border:4px solid #2A2A36;border-top-color:var(--vi2);animation:spin .8s linear infinite;margin:0 auto 10px}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lang='pt';
+try{const s=localStorage.getItem('bm-lang');lang=s==='en'||s==='pt'?s:((navigator.language||'pt').toLowerCase().startsWith('pt')?'pt':'en')}catch(e){}
+const T=o=>o[lang];
+const onLang=[];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ---------- marquee ---------- */
+const mqA=['Flutter','Dart','Amazon Bedrock*','C# .NET','BLoC','Riverpod','GetX','Firebase','Melos','Design System'];
+const mqB=['Clean Architecture','Server-Driven UI~','White label','CI/CD','GitHub Actions','Docker','Kubernetes','PostgreSQL','Redis','Node.js + TypeScript','Datadog'];
+const tagH=a=>a.map(t=>{const hi=t.endsWith('*'),lt=t.endsWith('~');return `<span class="tag${hi?' hi':lt?' lt':''}">${t.replace(/[*~]$/,'')}</span>`}).join('');
+$('#mq1').innerHTML=tagH(mqA)+tagH(mqA);$('#mq2').innerHTML=tagH(mqB)+tagH(mqB);
+
+/* ---------- hero ---------- */
+const h1=$('#heroName');
+h1.innerHTML=['Bernardo','Melo'].map(w=>[...w].map(c=>`<span class="ch" aria-hidden="true">${c}</span>`).join('')).join('<br>');
+const partners=[{n:'Conta Aurora',c:'#7C3AED',id:'aurora'},{n:'Banco Nimbus',c:'#2563EB',id:'nimbus'},{n:'Vértice Pay',c:'#059669',id:'vertice'},{n:'Lume Bank',c:'#E11D48',id:'lume'},{n:'Orla Digital',c:'#EA580C',id:'orla'}];
+let pIdx=0,buildN=186;
+const cycle=()=>{const p=partners[pIdx%partners.length];pIdx++;buildN++;
+  $('#wl').style.setProperty('--b',p.c);$('#wlName').textContent=p.n;$('#wlLogo').textContent=p.n[0];
+  $('#wlYName').textContent=p.n;$('#wlYId').textContent='br.com.'+p.id;$('#wlYColor').textContent='"'+p.c+'"';
+  $('#wlFile').textContent=p.id+'.yaml';$('#wlPipeName').textContent=p.id;$('#wlBuild').textContent='#'+buildN;
+  $$('#wlPipe div').forEach((r,i)=>{r.style.opacity=.25;setTimeout(()=>{r.style.opacity=1},140+i*170)});};
+cycle();if(!RM)setInterval(cycle,2800);
+
+const cntIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;cntIO.unobserve(el);const to=+el.dataset.count;
+  if(RM){el.textContent=to;return}const t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1500);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}),{threshold:.5});
+$$('[data-count]').forEach(el=>cntIO.observe(el));
+
+$$('#words [data-l]').forEach(sp=>{sp.innerHTML=sp.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ')});
+
+/* ---------- fio de luz ---------- */
+const page=$('#page'),fsvg=$('#fiber'),fb=$('#fbBase'),fp=$('#fbProg'),fh=$('#fbHead');
+let samp=[],FL=0,nodeEls=[],nodeYs=[];
+const tickFiber=()=>{if(!samp.length)return;const pr=page.getBoundingClientRect();const target=-pr.top+innerHeight*.6;
+  let lo=0,hi=samp.length-1,idx=0;if(target>=samp[hi][2])idx=hi;else{while(lo<=hi){const m=(lo+hi)>>1;if(samp[m][2]<=target){idx=m;lo=m+1}else hi=m-1}}
+  const s=samp[idx];fp.style.strokeDashoffset=String(FL-s[0]);fh.setAttribute('cx',s[1]);fh.setAttribute('cy',s[2]);
+  nodeEls.forEach((n,i)=>n.classList.toggle('lit',nodeYs[i]<=target+2));};
+const buildFiber=()=>{const pr=page.getBoundingClientRect();
+  nodeEls=$$('.node').filter(n=>n.getClientRects().length>0);
+  let pts=nodeEls.map(n=>{const r=n.getBoundingClientRect();return [r.left+r.width/2-pr.left,r.top+r.height/2-pr.top,n]});
+  pts.sort((a,b)=>a[1]-b[1]);nodeEls=pts.map(p=>p[2]);
+  const H=page.scrollHeight,W=page.clientWidth;fsvg.setAttribute('viewBox',`0 0 ${W} ${H}`);fsvg.style.height=H+'px';
+  if(pts.length<2)return;
+  let d=`M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+  for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],m=(b[1]-a[1])/2;d+=` C${a[0].toFixed(1)} ${(a[1]+m).toFixed(1)} ${b[0].toFixed(1)} ${(b[1]-m).toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`}
+  fb.setAttribute('d',d);fp.setAttribute('d',d);FL=fp.getTotalLength();fp.style.strokeDasharray=FL+' '+FL;
+  samp=[];const N=Math.min(2000,Math.max(300,Math.round(FL/6)));for(let i=0;i<=N;i++){const l=FL*i/N,p=fp.getPointAtLength(l);samp.push([l,p.x,p.y])}
+  nodeYs=pts.map(p=>p[1]);tickFiber();};
+let bTimer=0;const queueBuild=()=>{clearTimeout(bTimer);bTimer=setTimeout(buildFiber,140)};
+let rafF=0;addEventListener('scroll',()=>{if(!rafF)rafF=requestAnimationFrame(()=>{rafF=0;tickFiber()})},{passive:true});
+const pageRO=new ResizeObserver(queueBuild);pageRO.observe(page);
+addEventListener('load',queueBuild);if(document.fonts)document.fonts.ready.then(queueBuild);
+
+/* ---------- GSAP ---------- */
+const hasG=!!(window.gsap&&window.ScrollTrigger);
+if(hasG&&!RM){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('#heroName .ch',{yPercent:110,opacity:0,rotate:8,duration:1.1,ease:'expo.out',stagger:.045});
+  gsap.from(['.hero .pill','.hero .sub','.hero .ctas'],{y:26,opacity:0,duration:.9,delay:.35,stagger:.12,ease:'power3.out'});
+  gsap.from('.stage>*',{y:80,opacity:0,duration:1.2,delay:.6,stagger:.15,ease:'expo.out'});
+  gsap.to('.hero .glow',{yPercent:35,scale:1.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  $$('.rv').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'},onComplete:queueBuild}));
+  $$('.sh h2').forEach(h=>gsap.from(h,{y:70,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 88%'}}));
+  $$('#words [data-l]').forEach(sp=>gsap.to(sp.querySelectorAll('.w'),{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:'#words',start:'top 82%',end:'bottom 42%',scrub:true}}));
+}else{$$('#words .w').forEach(w=>{w.style.opacity=1})}
+
+/* ---------- BMP scrollytelling ---------- */
+const icons=$('#icons');const LET='ABCDEFGHJKLMNOPRSTUV';
+icons.innerHTML=Array.from({length:15},(_,i)=>`<i style="background:hsl(${(i*47+260)%360} 60% 45%);transition-delay:${i*40}ms">${LET[i]}</i>`).join('');
+const steps=$$('.step'),svs=$$('#sp .sv');
+const stepIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const s=e.target.dataset.s;steps.forEach(x=>x.classList.toggle('on',x===e.target));svs.forEach(v=>v.classList.toggle('on',v.dataset.s===s))}),{rootMargin:'-45% 0px -45% 0px'});
+steps.forEach(s=>stepIO.observe(s));steps[0].classList.add('on');
+
+/* ---------- BMP Agents: simulação ---------- */
+const QS=[
+ {key:'extrato.consultar',tool:'ext',intent:{pt:'consultar saldo',en:'check balance'},ans:{pt:'Seu saldo aparece no topo do extrato. Quer abrir?',en:'Your balance is at the top of your statement. Open it?'},sc:{pt:'Abrir extrato',en:'Open statement'}},
+ {key:'pix.chaves.listar',tool:'pix',intent:{pt:'listar chaves Pix',en:'list Pix keys'},ans:{pt:'Encontrei suas chaves Pix cadastradas.',en:'I found your registered Pix keys.'},sc:{pt:'Minhas chaves Pix',en:'My Pix keys'}},
+ {key:'pix.med.abrir',tool:'sc',intent:{pt:'contestar Pix',en:'dispute a Pix'},ans:{pt:'Posso abrir a devolução pelo Pix MED para você.',en:'I can open a Pix MED refund for you.'},sc:{pt:'Abrir Pix MED',en:'Open Pix MED'}}
+];
+const term=$('#term');let agBusy=false;
+const nd=k=>$(`#flow [data-k="${k}"]`),tl=k=>$(`#tools [data-k="${k}"]`);
+const line=(txt,col)=>{const d=document.createElement('div');d.className='ln';const a=document.createElement('span');a.textContent='› ';a.style.color=col||'#C4B5FD';const b=document.createElement('span');b.textContent=txt;d.append(a,b);term.append(d);requestAnimationFrame(()=>d.classList.add('on'))};
+$$('#qs button').forEach(b=>b.addEventListener('click',async()=>{if(agBusy)return;agBusy=true;const q=QS[+b.dataset.q];term.textContent='';
+  const seq=[
+   ['app',{pt:'App → envia a mensagem com a sessão do usuário',en:'App → sends the message with the user session'}],
+   ['bff',{pt:'BFF → junta o contexto do cliente',en:'BFF → gathers customer context'}],
+   ['gw',{pt:'Gateway → pré-filtros de escopo e segurança ✓',en:'Gateway → scope and safety pre-filters ✓'}],
+   ['ag',{pt:'BMP Agents → orquestra a conversa',en:'BMP Agents → orchestrates the conversation'}],
+   ['llm',{pt:`Bedrock → intenção: ${q.intent.pt} · chave: ${q.key}`,en:`Bedrock → intent: ${q.intent.en} · key: ${q.key}`}],
+   ['tool',{pt:`Chave ${q.key} → back-end resolve com a sessão do usuário`,en:`Key ${q.key} → back-end resolves it with the user session`}],
+   ['ag',{pt:'BMP Agents → monta resposta + atalho',en:'BMP Agents → builds answer + shortcut'}],
+   ['app',{pt:`App ← "${q.ans.pt}" [${q.sc.pt} ↗]`,en:`App ← "${q.ans.en}" [${q.sc.en} ↗]`}]];
+  for(const [k,msg] of seq){$$('#flow .nd,#tools .tool').forEach(x=>x.classList.remove('hot'));
+    if(k==='tool')tl(q.tool).classList.add('hot');else nd(k).classList.add('hot');
+    line(T(msg),k==='app'&&msg===seq[seq.length-1][1]?'#4ADE80':null);await sleep(RM?50:620)}
+  await sleep(900);$$('#flow .nd,#tools .tool').forEach(x=>x.classList.remove('hot'));agBusy=false;}));
+
+/* ---------- mapa neural ---------- */
+const MAPC={pt:'Bernardo Melo',en:'Bernardo Melo'};
+const GROUPS=[
+ {id:'mob',c:'#60A5FA',l:{pt:'Mobile Flutter',en:'Flutter mobile'},d:{pt:'Apps Flutter para iOS e Android, do desenho da arquitetura à loja.',en:'Flutter apps for iOS and Android, from architecture to the store.'},k:[
+  ['flutter','Flutter & Dart','Flutter & Dart','A base de tudo: um código para iOS, Android e web.','The foundation: one codebase for iOS, Android and web.'],
+  ['clean','Clean Architecture','Clean Architecture','Data, Domain e Presentation separados: regra de negócio testável e independente da tela.','Separate Data, Domain and Presentation: testable business logic, independent of the UI.'],
+  ['state','BLoC · Riverpod · GetX','BLoC · Riverpod · GetX','Gerência de estado escolhida por contexto; a UI só reage a estados.','State management picked by context; the UI only reacts to states.'],
+  ['melos','Monorepo Melos','Melos monorepo','Pacotes separados (Core, Design System, Blueprint, features) com scripts únicos de análise, teste e build.','Separate packages (Core, Design System, Blueprint, features) with shared analyze, test and build scripts.'],
+  ['ds','Design System','Design System','Componentes com tokens por parceiro: a mesma tela veste qualquer marca.','Components with per-partner tokens: the same screen wears any brand.'],
+  ['tests','Testes e TDD','Tests and TDD','Testes unitários, análise estática e code review antes de qualquer release.','Unit tests, static analysis and code review before any release.']]},
+ {id:'wl',c:'#A78BFA',l:{pt:'White label',en:'White label'},d:{pt:'Uma plataforma que gera, publica e gerencia os apps de todos os parceiros (trabalho de time).',en:'A platform that generates, ships and manages every partner\'s app (team effort).'},k:[
+  ['apps','+200 apps','200+ apps','Mais de 200 apps publicados e gerenciados a partir da mesma base Flutter.','200+ apps published and managed from the same Flutter codebase.'],
+  ['partners','Parceiros','Partners','Cada parceiro é configuração: marca, cores, features e identificadores. Novo parceiro não exige código novo.','Each partner is configuration: brand, colors, features and identifiers. A new partner needs no new code.'],
+  ['hub','Hub','Hub','Central que controla as lojas, acompanha o status de cada app e gerencia Remote Config e feature flags.','Control center for the stores, each app\'s status, Remote Config and feature flags.'],
+  ['rc','Remote Config','Remote Config','Ajustes de comportamento em produção sem nova versão.','Behavior tweaks in production without a new release.'],
+  ['ff','Feature flags','Feature flags','Liga e desliga features por parceiro, com rollout controlado.','Turn features on and off per partner with controlled rollouts.'],
+  ['pipe','Pipeline CI/CD','CI/CD pipeline','Build, testes, assinatura e publicação automatizados para todos os parceiros.','Automated build, tests, signing and release for every partner.'],
+  ['as','App Store','App Store','Publicação integrada à App Store Connect.','Releases integrated with App Store Connect.'],
+  ['gp','Google Play','Google Play','Publicação integrada ao Google Play Console.','Releases integrated with Google Play Console.']]},
+ {id:'sd',c:'#34D399',l:{pt:'Server-Driven UI',en:'Server-Driven UI'},d:{pt:'Telas descritas pelo servidor e montadas no app, sem nova versão na loja.',en:'Screens described by the server and built in the app, without a store release.'},k:[
+  ['schema','Schema JSON','JSON schema','Contrato versionado que o app valida antes de renderizar.','Versioned contract the app validates before rendering.'],
+  ['reg','Registry de componentes','Component registry','Mapeia cada tipo para um widget do Design System, com fallback para tipos desconhecidos.','Maps each type to a Design System widget, with a fallback for unknown types.'],
+  ['act','Ações e deep links','Actions and deep links','Botões carregam ações que o app executa de forma controlada.','Buttons carry actions the app executes in a controlled way.']]},
+ {id:'ai',c:'#F472B6',l:{pt:'IA',en:'AI'},d:{pt:'Meu ramo: agentes que entendem o app inteiro, com segurança por desenho.',en:'My branch: agents that understand the whole app, secure by design.'},k:[
+  ['agents','BMP Agents','BMP Agents','Criado por mim: back-end de agentes em C# (.NET) que orquestra a BMP, para uso interno e externo.','Built by me: a C# (.NET) agent back-end that orchestrates BMP, for internal and external use.'],
+  ['bed','Amazon Bedrock','Amazon Bedrock','O modelo entende a pergunta e decide quais chaves usar.','The model understands the question and decides which keys to use.'],
+  ['bff','BFF','BFF','Integração direta com o back-end for front-end, que já conhece o cliente.','Direct integration with the back-end for front-end, which already knows the customer.'],
+  ['gw','Gateway + pré-filtros','Gateway + pre-filters','Barra pedidos fora do escopo antes de chegarem ao modelo.','Blocks out-of-scope requests before they reach the model.'],
+  ['keys','Chaves, não endpoints','Keys, not endpoints','A IA não vê URLs nem tokens: pede uma chave e o back-end resolve com a sessão do usuário.','The AI sees no URLs or tokens: it asks for a key and the back-end resolves it with the user\'s session.'],
+  ['short','Atalhos no app','In-app shortcuts','Respostas com atalhos que abrem a tela certa: extrato, chaves Pix, Pix MED.','Answers with shortcuts that open the right screen: statement, Pix keys, Pix MED.'],
+  ['imp','Impulsify','Impulsify','Onde a arquitetura de agentes nasceu: atendimento e vendas no WhatsApp com IA.','Where the agent architecture was born: AI sales and support on WhatsApp.'],
+  ['kb','Base de conhecimento','Knowledge base','Criada por mim: guarda como o time pensa e decide, e alimenta as skills do Claude.','Created by me: captures how the team thinks and decides, and feeds the Claude skills.'],
+  ['review','Review de PR com IA','AI PR review','Cada PR revisada pelo Claude com a base de conhecimento, apontando o que está certo e o que está errado.','Every PR reviewed by Claude with the knowledge base, flagging what is right and what is wrong.']]},
+ {id:'be',c:'#FBBF24',l:{pt:'Back-end e cloud',en:'Back-end and cloud'},d:{pt:'A infraestrutura que sustenta apps e agentes.',en:'The infrastructure behind apps and agents.'},k:[
+  ['net','C# .NET','C# .NET','Back-end dos agentes e anos de sistemas corporativos de grande escala na Localiza&Co.','The agents\' back-end and years of enterprise systems at Localiza&Co.'],
+  ['nodejs','Node.js + TS','Node.js + TS','Back-end da Impulsify, com filas e integrações.','Impulsify\'s back-end, with queues and integrations.'],
+  ['db','PostgreSQL · Redis','PostgreSQL · Redis','Dados, cache e filas.','Data, cache and queues.'],
+  ['cloud','AWS · Azure','AWS · Azure','Bedrock, EKS, Azure e Firebase em produção.','Bedrock, EKS, Azure and Firebase in production.'],
+  ['k8s','Docker · Kubernetes','Docker · Kubernetes','Serviços em containers.','Containerized services.'],
+  ['obs','Observabilidade','Observability','Datadog, AppDynamics, Kafka e Zabbix para pegar incidentes antes do cliente.','Datadog, AppDynamics, Kafka and Zabbix to catch incidents before customers do.'],
+  ['auto','Automação','Automation','Na Localiza&Co: tarefas que levavam até um mês passaram a levar minutos.','At Localiza&Co: tasks that took up to a month now take minutes.']]},
+ {id:'fin',c:'#FB7185',l:{pt:'Produto financeiro',en:'Financial product'},d:{pt:'Funcionalidades reguladas, em produção, para muitos clientes.',en:'Regulated features in production for many customers.'},k:[
+  ['med','Pix MED','Pix MED','Mecanismo Especial de Devolução do Pix nos apps.','Pix Special Refund Mechanism in the apps.'],
+  ['csat','CSAT','CSAT','Pesquisa de satisfação do cliente dentro do app.','In-app customer satisfaction survey.'],
+  ['push','Push · Firebase','Push · Firebase','Notificações e serviços Firebase integrados.','Integrated notifications and Firebase services.']]}
+];
+const CROSS=[['hub','pipe'],['hub','rc'],['hub','ff'],['rc','ff'],['pipe','as'],['pipe','gp'],['partners','ds'],['partners','melos'],['ds','reg'],['schema','hub'],['act','short'],['agents','bff'],['bff','gw'],['gw','keys'],['keys','short'],['agents','bed'],['imp','agents'],['agents','net'],['imp','nodejs'],['bed','cloud'],['med','short'],['obs','hub'],['clean','state'],['tests','pipe'],['flutter','apps'],['k8s','cloud'],['db','nodejs'],['csat','ff'],['push','partners'],['kb','ds'],['kb','review'],['kb','clean'],['review','tests'],['review','pipe'],['auto','net']];
+const MN=[],ME=[],byId={};
+const addN=n=>{n.i=MN.length;MN.push(n);byId[n.id]=n;return n};
+addN({id:'center',lv:0,c:'#C4B5FD',l:MAPC,d:{pt:'Tudo o que construí e ajudei a construir, ligado: apps, plataforma, IA e infraestrutura. A IA, com o BMP Agents e a base de conhecimento, fui eu que criei.',en:'Everything I built and helped build, connected: apps, platform, AI and infrastructure. The AI, with BMP Agents and the knowledge base, is what I created.'},g:null});
+GROUPS.forEach((g,gi)=>{const h=addN({id:g.id,lv:1,c:g.c,l:g.l,d:g.d,g:g,gi});ME.push([0,h.i]);
+  g.k.forEach((k,ki)=>{const n=addN({id:k[0],lv:2,c:g.c,l:{pt:k[1],en:k[2]},d:{pt:k[3],en:k[4]},g:g,gi,ki,kn:g.k.length});ME.push([h.i,n.i])})});
+CROSS.forEach(([a,b])=>ME.push([byId[a].i,byId[b].i]));
+MN.forEach(n=>{n.nb=new Set();n.ph=Math.random()*6.28});ME.forEach(([a,b])=>{MN[a].nb.add(b);MN[b].nb.add(a)});
+const mapEl=$('#map'),cv=$('#mapc'),cx2=cv.getContext('2d');let MW=0,MH=0,DPR=1,small=false;
+const stars=Array.from({length:140},()=>[Math.random(),Math.random(),Math.random()*1.4+.3,Math.random()]);
+const layoutMap=()=>{DPR=Math.min(2,devicePixelRatio||1);MW=mapEl.clientWidth;MH=mapEl.clientHeight;cv.width=MW*DPR;cv.height=MH*DPR;small=MW<700;
+  const cx=MW/2,cy=MH/2,Rx=small?MW*.44:MW*.4,Ry=MH*(small?.45:.43),G=GROUPS.length;
+  MN.forEach(n=>{if(n.lv===0){n.x=cx;n.y=cy;n.r=small?20:26;return}
+    const ga=-Math.PI/2+n.gi*2*Math.PI/G;
+    if(n.lv===1){n.a=ga;n.x=cx+Math.cos(ga)*Rx*.42;n.y=cy+Math.sin(ga)*Ry*.42;n.r=small?10:13;return}
+    const spread=Math.min(1.02,n.kn*.15),a=ga+(n.kn>1?(n.ki/(n.kn-1)-.5)*spread:0),rr=n.kn>6?[.66,.82,.98][n.ki%3]:(n.ki%2?.97:.76);
+    n.a=a;n.x=cx+Math.cos(a)*Rx*rr;n.y=cy+Math.sin(a)*Ry*rr;n.r=small?4.5:6});};
+let hover=-1,sel=-1,pulses=[],lastSpawn=0,mapVis=false,raf=0;
+const focusI=()=>hover>=0?hover:sel;
+const hexA=(h,a)=>{const n=parseInt(h.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`};
+const ctrl=(a,b)=>{const c=byId.center;return [(a.x+b.x)/2+(c.x-(a.x+b.x)/2)*.12,(a.y+b.y)/2+(c.y-(a.y+b.y)/2)*.12]};
+const pos=(n,t)=>[n.x+(RM?0:Math.sin(t*.0007+n.ph)*(n.lv?4:2)),n.y+(RM?0:Math.cos(t*.0006+n.ph)*(n.lv?4:2))];
+const drawMap=t=>{const c=cx2;c.setTransform(DPR,0,0,DPR,0,0);c.clearRect(0,0,MW,MH);
+  stars.forEach(s=>{c.fillStyle=`rgba(255,255,255,${.08+.25*Math.abs(Math.sin(t*.0005+s[3]*9))})`;c.beginPath();c.arc(s[0]*MW,s[1]*MH,s[2],0,6.28);c.fill()});
+  const f=focusI(),fn=f>=0?MN[f]:null;const P=MN.map(n=>pos(n,t));
+  ME.forEach(([a,b],ei)=>{const A=MN[a],B=MN[b];const on=fn&&(a===f||b===f);const cross=A.lv===2&&B.lv===2;
+    c.strokeStyle=on?hexA(B.lv?B.c:A.c,.95):hexA(A.lv===0?B.c:A.c,fn?.05:(cross?.1:.2));c.lineWidth=on?2:1;
+    if(cross&&!on)c.setLineDash([3,5]);else c.setLineDash([]);
+    const k=ctrl({x:P[a][0],y:P[a][1]},{x:P[b][0],y:P[b][1]});c.beginPath();c.moveTo(P[a][0],P[a][1]);c.quadraticCurveTo(k[0],k[1],P[b][0],P[b][1]);c.stroke()});
+  c.setLineDash([]);
+  if(!RM&&t-lastSpawn>(fn?90:140)){lastSpawn=t;let cand=ME.map((e,i)=>i);if(fn)cand=cand.filter(i=>ME[i][0]===f||ME[i][1]===f);const ei=cand[Math.floor(Math.random()*cand.length)];if(ei!=null)pulses.push({e:ei,p:0,s:.008+Math.random()*.012,d:Math.random()<.5})}
+  pulses=pulses.filter(p=>p.p<=1);pulses.forEach(p=>{p.p+=p.s;const [a,b]=ME[p.e];const A=P[p.d?b:a],B=P[p.d?a:b];const k=ctrl({x:A[0],y:A[1]},{x:B[0],y:B[1]});const u=p.p,x=(1-u)*(1-u)*A[0]+2*(1-u)*u*k[0]+u*u*B[0],y=(1-u)*(1-u)*A[1]+2*(1-u)*u*k[1]+u*u*B[1];
+    const col=MN[p.d?a:b].c;c.fillStyle=col;c.shadowColor=col;c.shadowBlur=12;c.beginPath();c.arc(x,y,2.4,0,6.28);c.fill();c.shadowBlur=0});
+  MN.forEach((n,i)=>{const [x,y]=P[i];const rel=!fn||i===f||fn.nb.has(i);c.globalAlpha=rel?1:.22;
+    if(n.lv===0){const g=c.createRadialGradient(x-n.r*.35,y-n.r*.4,2,x,y,n.r*2.4);g.addColorStop(0,'#F5F0FF');g.addColorStop(.25,'#C4B5FD');g.addColorStop(.55,'#7C3AED');g.addColorStop(1,'rgba(124,58,237,0)');c.fillStyle=g;c.beginPath();c.arc(x,y,n.r*2.4,0,6.28);c.fill();
+      c.fillStyle='#fff';c.font=`400 ${small?13:16}px "Archivo Black",sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText('BM',x,y+1)}
+    else{c.shadowColor=n.c;c.shadowBlur=i===f?28:(n.lv===1?16:8);c.fillStyle=n.lv===1?n.c:'#0B0B12';c.strokeStyle=n.c;c.lineWidth=2;c.beginPath();c.arc(x,y,n.r+(i===f?3:0),0,6.28);c.fill();if(n.lv===2)c.stroke();c.shadowBlur=0}
+    const showL=n.lv<2||!small||(fn&&(i===f||fn.nb.has(i)));
+    if(showL&&n.lv>0){const lbl=T(n.l);c.font=n.lv===1?`700 ${small?13:15}px Inter,sans-serif`:`500 ${small?12:13}px Inter,sans-serif`;c.textBaseline='middle';
+      const ca=Math.cos(n.a),sa=Math.sin(n.a);let tx=x,ty=y;
+      if(n.lv===1){c.textAlign='center';ty=y-n.r-12}
+      else if(ca>=0){c.textAlign='left';tx=x+n.r+8}else{c.textAlign='right';tx=x-n.r-8}
+      const w=c.measureText(lbl).width,bx=c.textAlign==='left'?tx:c.textAlign==='right'?tx-w:tx-w/2;
+      if(bx<4)tx+=4-bx;if(bx+w>MW-4)tx-=bx+w-MW+4;
+      c.fillStyle=n.lv===1?'#fff':(i===f?'#fff':'#C9C9D6');c.fillText(lbl,tx,ty)}
+    c.globalAlpha=1});};
+const loop=t=>{raf=0;drawMap(t);if(mapVis&&!RM)raf=requestAnimationFrame(loop)};
+const kick=()=>{if(RM||!mapVis){drawMap(performance.now());return}if(!raf)raf=requestAnimationFrame(loop)};
+const mapInfo=()=>{const f=focusI();const n=MN[f>=0?f:0];$('#miK').textContent=n.lv===0?(lang==='pt'?'centro':'center'):T(n.g.l);$('#miT').textContent=T(n.l);$('#miD').textContent=T(n.d);
+  const nb=$('#miN');nb.textContent='';[...n.nb].slice(0,9).forEach(j=>{const s=document.createElement('span');s.textContent=T(MN[j].l);s.style.borderColor=hexA(MN[j].c,.5);nb.append(s)});
+  $$('#mapGroups button').forEach(b=>b.setAttribute('aria-pressed',String(sel>=0&&MN[sel].id===b.dataset.g)))};
+const hit=(e,pad)=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=-1,bd=1e9;MN.forEach((n,i)=>{const d=Math.hypot(n.x-x,n.y-y);if(d<n.r+pad&&d<bd){bd=d;best=i}});return best};
+cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const h=hit(e,12);if(h!==hover){hover=h;cv.style.cursor=h>=0?'pointer':'crosshair';mapInfo();kick()}});
+cv.addEventListener('pointerleave',()=>{hover=-1;mapInfo();kick()});
+cv.addEventListener('click',e=>{const h=hit(e,e.pointerType==='mouse'?12:20);sel=h===sel?-1:h;if(e.pointerType!=='mouse')hover=-1;mapInfo();kick()});
+const renderGroups=()=>{$('#mapGroups').innerHTML=GROUPS.map(g=>`<button type="button" data-g="${g.id}" aria-pressed="false"><i style="background:${g.c}"></i>${T(g.l)}</button>`).join('');
+  $$('#mapGroups button').forEach(b=>b.addEventListener('click',()=>{const i=byId[b.dataset.g].i;sel=sel===i?-1:i;hover=-1;mapInfo();kick()}))};
+renderGroups();layoutMap();mapInfo();
+const mapRO=new ResizeObserver(()=>{layoutMap();kick()});mapRO.observe(mapEl);
+const mapIO=new IntersectionObserver(es=>{mapVis=es[0].isIntersecting;kick()});mapIO.observe(mapEl);
+onLang.push(()=>{renderGroups();mapInfo();kick()});
+
+/* ---------- Lab: abas ---------- */
+const tabs=$$('[role=tab]');
+const showTab=b=>{tabs.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).classList.toggle('on',on)});if(b.id==='b-mod')requestAnimationFrame(drawGraph)};
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>showTab(b));b.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();showTab(n)})});
+tabs.forEach((b,i)=>{b.tabIndex=i?-1:0});
+
+$$('.copy').forEach(b=>b.addEventListener('click',async()=>{const code=b.parentElement.querySelector('code');try{await navigator.clipboard.writeText(code.textContent);b.textContent='Copied ✓'}catch(e){b.textContent='—'}setTimeout(()=>{b.textContent='Copy'},1600)}));
+
+/* State */
+const stView=$('#stView'),stLog=$('#stLog');let stBusy=false,stState='idle';
+const ST={idle:{pt:'Pronto para enviar',en:'Ready to send'},loading:{pt:'Enviando…',en:'Sending…'},success:{pt:'Pix enviado!',en:'Pix sent!'},failure:{pt:'Falhou: saldo insuficiente',en:'Failed: insufficient funds'}};
+const stDraw=()=>{const ic=stState==='loading'?'<div class="spin"></div>':stState==='success'?'<div style="width:56px;height:56px;border-radius:50%;background:#16A34A;display:grid;place-items:center;margin:0 auto 10px;font-size:28px">✓</div>':stState==='failure'?'<div style="width:56px;height:56px;border-radius:50%;background:#BE123C;display:grid;place-items:center;margin:0 auto 10px;font-size:28px">!</div>':'<div style="width:56px;height:56px;border-radius:50%;border:2px dashed #3A3A4E;margin:0 auto 10px"></div>';
+  stView.innerHTML=`<div>${ic}<b style="font-size:14px">${T(ST[stState])}</b></div>`};
+const stLine=t=>{const d=document.createElement('div');d.textContent=t;stLog.prepend(d)};
+const hot=id=>{['pE','pB','pS'].forEach(x=>$('#'+x).classList.toggle('hot',x===id))};
+const stRun=async ok=>{if(stBusy)return;stBusy=true;
+  $('#pEv').textContent='PixSent(50.0)';hot('pE');stLine('bloc.add(PixSent(50.0))');await sleep(450);
+  hot('pB');stLine('PixBloc → SendPixUseCase(50.0)');await sleep(450);
+  hot('pS');$('#pSv').textContent='PixLoading';stState='loading';stDraw();stLine('emit(PixLoading())');await sleep(1100);
+  $('#pSv').textContent=ok?'PixSuccess':'PixFailure("saldo insuficiente")';stState=ok?'success':'failure';stDraw();stLine(ok?'emit(PixSuccess())':'emit(PixFailure(...))');await sleep(500);hot(null);stBusy=false};
+$('#stOk').addEventListener('click',()=>stRun(true));$('#stFail').addEventListener('click',()=>stRun(false));
+$('#stReset').addEventListener('click',()=>{if(stBusy)return;stState='idle';$('#pSv').textContent='PixIdle';$('#pEv').textContent='—';stDraw();stLog.textContent=''});
+stDraw();onLang.push(stDraw);
+$$('#codeSeg button').forEach(b=>b.addEventListener('click',()=>{$$('#codeSeg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$$('#t-state pre[data-code]').forEach(p=>{p.hidden=p.dataset.code!==b.dataset.c})}));
+
+/* Modular */
+const PK={app_a:{t:{pt:'App do parceiro A',en:'Partner A app'},d:{pt:'Só configuração: marca, flavors, ícones e quais features ligar. Quase nenhum código.',en:'Just configuration: brand, flavors, icons and which features to enable. Almost no code.'}},
+ app_b:{t:{pt:'App do parceiro B',en:'Partner B app'},d:{pt:'Mesmo código, outra marca, gerado pela mesma pipeline.',en:'Same code, another brand, generated by the same pipeline.'}},
+ app_n:{t:{pt:'+200 apps',en:'200+ apps'},d:{pt:'Cada novo parceiro é mais um pacote de configuração em cima do Blueprint.',en:'Each new partner is one more configuration package on top of the Blueprint.'}},
+ blueprint:{t:{pt:'Blueprint',en:'Blueprint'},d:{pt:'O app modelo: navegação, injeção de dependência e composição das features. Todos os parceiros herdam dele.',en:'The template app: navigation, dependency injection and feature composition. Every partner inherits from it.'}},
+ f_pix:{t:{pt:'Feature Pix',en:'Pix feature'},d:{pt:'Pix e Pix MED, isolados com suas próprias camadas Data, Domain e Presentation, e seus testes.',en:'Pix and Pix MED, isolated with their own Data, Domain and Presentation layers, and their tests.'}},
+ f_ext:{t:{pt:'Feature Extrato',en:'Statement feature'},d:{pt:'Extrato e comprovantes; liga e desliga por feature flag.',en:'Statement and receipts; toggled by feature flag.'}},
+ f_card:{t:{pt:'Feature Cartões',en:'Cards feature'},d:{pt:'Cartões e faturas, sem depender de outras features.',en:'Cards and bills, with no dependency on other features.'}},
+ f_ag:{t:{pt:'Feature Agents',en:'Agents feature'},d:{pt:'O chat de IA do BMP Agents, plugável em qualquer parceiro.',en:'The BMP Agents AI chat, pluggable into any partner.'}},
+ core:{t:{pt:'Core',en:'Core'},d:{pt:'Ferramentas da empresa: rede, autenticação, analytics, Remote Config e utilitários.',en:'Company tooling: networking, auth, analytics, Remote Config and utilities.'}},
+ ds:{t:{pt:'Design System',en:'Design System'},d:{pt:'Componentes e tokens. Cada parceiro troca os tokens; os componentes continuam os mesmos.',en:'Components and tokens. Each partner swaps tokens; components stay the same.'}}};
+const PE=[['app_a','blueprint'],['app_b','blueprint'],['app_n','blueprint'],['blueprint','f_pix'],['blueprint','f_ext'],['blueprint','f_card'],['blueprint','f_ag'],['f_pix','core'],['f_pix','ds'],['f_ext','core'],['f_ext','ds'],['f_card','core'],['f_card','ds'],['f_ag','core'],['f_ag','ds'],['blueprint','core'],['blueprint','ds']];
+let pkSel='blueprint';
+const desc=p=>{const s=new Set();const go=x=>PE.forEach(([a,b])=>{if(a===x&&!s.has(b)){s.add(b);go(b)}});go(p);return s};
+const drawGraph=()=>{const g=$('#graph'),sv=$('#gsvg');if(!g.offsetWidth)return;const gr=g.getBoundingClientRect();const ds=desc(pkSel);
+  sv.setAttribute('viewBox',`0 0 ${gr.width} ${gr.height}`);
+  sv.innerHTML=PE.map(([a,b])=>{const A=$(`.pk[data-p="${a}"]`).getBoundingClientRect(),B=$(`.pk[data-p="${b}"]`).getBoundingClientRect();
+    const x1=A.left+A.width/2-gr.left,y1=A.bottom-gr.top,x2=B.left+B.width/2-gr.left,y2=B.top-gr.top,m=(y2-y1)/2;const on=(a===pkSel||ds.has(a))&&ds.has(b);
+    return `<path d="M${x1} ${y1} C${x1} ${y1+m} ${x2} ${y2-m} ${x2} ${y2}" fill="none" stroke="${on?'#C4B5FD':'rgba(255,255,255,.12)'}" stroke-width="${on?2:1}"/>`}).join('');
+  $$('.pk').forEach(b=>{const p=b.dataset.p;b.classList.toggle('sel',p===pkSel);b.classList.toggle('dep',ds.has(p));b.classList.toggle('dim',p!==pkSel&&!ds.has(p))});
+  $('#mName').textContent=pkSel;$('#mTitle').textContent=T(PK[pkSel].t);$('#mBody').textContent=T(PK[pkSel].d)};
+$$('.pk').forEach(b=>b.addEventListener('click',()=>{pkSel=b.dataset.p;drawGraph()}));
+const graphRO=new ResizeObserver(drawGraph);graphRO.observe($('#graph'));onLang.push(drawGraph);
+
+/* Clean */
+const CL=[{t:'Presentation',d:{pt:'Widgets desenham estados; Bloc e ViewModels recebem eventos e chamam use cases. Nada de regra de negócio aqui.',en:'Widgets draw states; Blocs and ViewModels receive events and call use cases. No business rules here.'}},
+ {t:'Domain',d:{pt:'O coração: entidades, use cases e contratos de repositório. Dart puro, sem Flutter e sem HTTP, testável em milissegundos.',en:'The heart: entities, use cases and repository contracts. Pure Dart, no Flutter and no HTTP, testable in milliseconds.'}},
+ {t:'Data',d:{pt:'Implementa os contratos: chama APIs, converte DTOs em entidades e transforma erros em Failures.',en:'Implements the contracts: calls APIs, maps DTOs to entities and turns errors into Failures.'}}];
+let clSel=0,clBusy=false;
+const clDraw=()=>{$$('.layer').forEach(b=>b.classList.toggle('sel',+b.dataset.y===clSel));$('#cTitle').textContent=CL[clSel].t;$('#cBody').textContent=T(CL[clSel].d)};
+$$('.layer').forEach(b=>b.addEventListener('click',()=>{clSel=+b.dataset.y;clDraw()}));clDraw();onLang.push(clDraw);
+$('#cleanRun').addEventListener('click',async()=>{if(clBusy)return;clBusy=true;const lg=$('#cleanLog');lg.textContent='';
+  const seq=[[0,{pt:'Presentation → PixBloc recebe PixSent(50.0)',en:'Presentation → PixBloc receives PixSent(50.0)'}],[1,{pt:'Domain → SendPixUseCase valida o valor',en:'Domain → SendPixUseCase validates the amount'}],[2,{pt:'Data → PixRepositoryImpl chama a API e converte o DTO',en:'Data → PixRepositoryImpl calls the API and maps the DTO'}],[1,{pt:'Domain ← Right(Receipt)',en:'Domain ← Right(Receipt)'}],[0,{pt:'Presentation ← emit(PixSuccess()) e a tela atualiza',en:'Presentation ← emit(PixSuccess()) and the screen updates'}]];
+  for(const [y,m] of seq){$$('.layer').forEach(b=>b.classList.toggle('hot',+b.dataset.y===y));const d=document.createElement('div');d.textContent=T(m);lg.append(d);await sleep(RM?50:750)}
+  $$('.layer').forEach(b=>b.classList.remove('hot'));clBusy=false});
+
+/* Server-Driven UI */
+const SDP={pt:[
+ {screen:'home',version:2,components:[{type:'banner',title:'Cashback em dobro',subtitle:'Só esta semana',color:'#7C3AED'},{type:'chips',items:['Pix','Cartões','Investir']},{type:'card',title:'Seu limite aumentou',body:'Confira as novas condições no app.'},{type:'button',label:'Ver ofertas',action:'deeplink://ofertas'}]},
+ {screen:'campanha',version:2,components:[{type:'text',value:'Semana do Pix'},{type:'banner',title:'Até 10% de cashback',subtitle:'Pagando com Pix',color:'#E11D48'},{type:'card',title:'Como participar',body:'Ative a campanha e pague com Pix até domingo.'},{type:'button',label:'Ativar campanha',action:'event://campaign_opt_in'}]},
+ {screen:'aviso',version:2,components:[{type:'banner',title:'Manutenção programada',subtitle:'Domingo, 02h às 04h',color:'#0E7490'},{type:'card',title:'O que muda?',body:'Pix e transferências ficam indisponíveis durante a janela.'},{type:'button',label:'Entendi',action:'close'}]}],
+en:[
+ {screen:'home',version:2,components:[{type:'banner',title:'Double cashback',subtitle:'This week only',color:'#7C3AED'},{type:'chips',items:['Pix','Cards','Invest']},{type:'card',title:'Your limit went up',body:'Check the new conditions in the app.'},{type:'button',label:'See offers',action:'deeplink://offers'}]},
+ {screen:'campaign',version:2,components:[{type:'text',value:'Pix Week'},{type:'banner',title:'Up to 10% cashback',subtitle:'Paying with Pix',color:'#E11D48'},{type:'card',title:'How to join',body:'Turn on the campaign and pay with Pix until Sunday.'},{type:'button',label:'Join campaign',action:'event://campaign_opt_in'}]},
+ {screen:'notice',version:2,components:[{type:'banner',title:'Scheduled maintenance',subtitle:'Sunday, 2am to 4am',color:'#0E7490'},{type:'card',title:'What changes?',body:'Pix and transfers are unavailable during the window.'},{type:'button',label:'Got it',action:'close'}]}]};
+const sdJ=$('#sdJson'),sdO=$('#sdOut'),sdE=$('#sdErr');let sdPreset=0,sdEdited=false;
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=String(txt);return e};
+const sdRender=()=>{let o;try{o=JSON.parse(sdJ.value)}catch(e){sdE.style.color='';sdE.textContent=lang==='pt'?'JSON inválido: o app manteria a última tela válida em cache.':'Invalid JSON: the app would keep the last valid screen from cache.';return}
+  if(!o||!Array.isArray(o.components)){sdE.style.color='';sdE.textContent=lang==='pt'?'Falta a lista "components".':'Missing the "components" list.';return}
+  sdO.textContent='';const unk=[];
+  o.components.forEach(c=>{if(!c||typeof c!=='object')return;let n=null;
+    if(c.type==='banner'){n=el('div','sd-banner');const col=/^#[0-9a-f]{3,8}$/i.test(c.color||'')?c.color:'#7C3AED';n.style.background=`linear-gradient(135deg,${col},#1E1B4B)`;n.append(el('b',null,c.title||''));const s=el('div',null,c.subtitle||'');s.style.opacity=.85;n.append(s)}
+    else if(c.type==='text'){n=el('div','sd-text',c.value||'');n.style.fontSize='16px'}
+    else if(c.type==='chips'){n=el('div','sd-chips');(Array.isArray(c.items)?c.items:[]).slice(0,8).forEach(i=>n.append(el('span',null,i)))}
+    else if(c.type==='card'){n=el('div','sd-card');n.append(el('b',null,c.title||''));const p=el('div',null,c.body||'');p.style.color='#A6A6B9';p.style.marginTop='4px';n.append(p)}
+    else if(c.type==='button'){n=el('div','sd-btn',c.label||'OK');n.style.marginTop='auto'}
+    else unk.push(String(c.type));
+    if(n)sdO.append(n)});
+  if(unk.length){sdE.style.color='#FDE68A';sdE.textContent=(lang==='pt'?'Fallback: tipo desconhecido ignorado → ':'Fallback: unknown type skipped → ')+unk.join(', ')}else{sdE.textContent=''}};
+const sdLoad=i=>{sdPreset=i;sdEdited=false;sdJ.value=JSON.stringify(SDP[lang][i],null,2);$$('#sdPre button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.p===i)));sdRender()};
+$$('#sdPre button').forEach(b=>b.addEventListener('click',()=>sdLoad(+b.dataset.p)));
+sdJ.addEventListener('input',()=>{sdEdited=true;sdRender()});
+onLang.push(()=>{if(!sdEdited)sdLoad(sdPreset);else sdRender()});
+
+/* White label builder */
+const SW=['#7C3AED','#2563EB','#059669','#E11D48','#EA580C','#0F766E'];let wbC=SW[0],wbBusy=false;
+$('#wbSw').innerHTML=SW.map((c,i)=>`<button type="button" data-c="${c}" aria-label="${c}" aria-pressed="${i?'false':'true'}" style="background:${c}"></button>`).join('')+'<input type="color" id="wbCustom" value="#7C3AED" aria-label="Custom">';
+const slug=s=>(s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')||'parceiro').slice(0,20);
+const wbUpd=()=>{const name=$('#wbIn').value.trim()||'Nova Conta',r=$('#wbR').value,s=slug(name);const ph=$('#wb');ph.style.setProperty('--b',wbC);ph.style.setProperty('--r',r+'px');
+  $('#wbName').textContent=name;$('#wbLogo').textContent=name[0].toUpperCase();
+  $('#wbCfg').textContent=`# partners/${s}.yaml\napp_name: ${name}\nbundle_id: br.com.${s}.app\ntheme:\n  primary: "${wbC}"\n  radius: ${r}\nfeatures: [pix, pix_med, csat, agents]\nsdui: true`};
+$$('#wbSw button').forEach(b=>b.addEventListener('click',()=>{wbC=b.dataset.c;$$('#wbSw button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));wbUpd()}));
+$('#wbCustom').addEventListener('input',e=>{wbC=e.target.value;$$('#wbSw button').forEach(x=>x.setAttribute('aria-pressed','false'));wbUpd()});
+$('#wbIn').addEventListener('input',wbUpd);$('#wbR').addEventListener('input',wbUpd);wbUpd();
+$('#wbGo').addEventListener('click',async()=>{if(wbBusy)return;wbBusy=true;const s=slug($('#wbIn').value.trim()||'Nova Conta');const box=$('#wbSteps');box.textContent='';
+  const L=['melos bootstrap','flutter analyze','flutter test',`flutter build ipa --flavor ${s}`,`flutter build appbundle --flavor ${s}`,'App Store Connect ↑','Google Play Console ↑'];
+  for(const t of L){const d=el('div','run','… '+t);box.append(d);await sleep(RM?40:520);d.className='ok';d.textContent='✓ '+t}
+  box.append(el('div','ok',lang==='pt'?'App nº 201 pronto (simulação)':'App #201 ready (simulation)'));wbBusy=false});
+
+/* IA First: fluxo + review */
+const kn=$$('#kflow .nd');let kI=0,kVis=false;
+const kIO=new IntersectionObserver(es=>{kVis=es[0].isIntersecting});kIO.observe($('#kflow'));
+if(!RM)setInterval(()=>{if(!kVis)return;kn.forEach((n,i)=>n.classList.toggle('hot',i===kI%kn.length));kI++},900);
+const RVS=[
+ [3,'ok',{pt:'OldCard → DsCard: componente do novo Design System',en:'OldCard → DsCard: new Design System component'},'design_system.md#cards'],
+ [6,'ok',{pt:'Texto vem do l10n e usa DsText.body',en:'Text comes from l10n and uses DsText.body'},'i18n.md'],
+ [7,'bad',{pt:'Cor fixa Color(0xFF7C3AED): use DsTokens.primary para respeitar a marca do parceiro',en:'Hardcoded Color(0xFF7C3AED): use DsTokens.primary to respect the partner brand'},'tokens.md#cores'],
+ [7,'bad',{pt:'Divisor manual com Container: use DsDivider()',en:'Manual divider with Container: use DsDivider()'},'design_system.md#divider'],
+ [8,'ok',{pt:'DsButton.primary com label traduzido e callback injetado',en:'DsButton.primary with a translated label and injected callback'},'design_system.md#buttons']];
+let rvBusy=false;
+$('#rvRun').addEventListener('click',async()=>{if(rvBusy)return;rvBusy=true;const ul=$('#rvList');ul.textContent='';$('#rvSum').textContent='';
+  for(const [ln,k,m,src] of RVS){$$('#diff .dl').forEach(d=>d.classList.toggle('hl',+d.dataset.ln===ln));
+    const li=el('li',k);li.append(el('b',null,k==='ok'?'✓':'!'));const tx=el('span',null,T(m));tx.append(el('small',null,(lang==='pt'?'linha ':'line ')+(37+ln)+' · kb/'+src));li.append(tx);ul.append(li);await sleep(RM?40:650)}
+  $$('#diff .dl').forEach(d=>d.classList.remove('hl'));
+  const s=$('#rvSum');s.textContent=lang==='pt'?'3 pontos certos · 2 para corrigir. O time revisa e aprova.':'3 things right · 2 to fix. The team reviews and approves.';s.style.color='#FDE68A';rvBusy=false});
+
+/* contato */
+$('#copyMail').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('bernardomelofacu@gmail.com');b.textContent=lang==='pt'?'Copiado ✓':'Copied ✓'}catch(err){b.textContent='bernardomelofacu@gmail.com'}});
+
+/* idioma */
+const setLang=l=>{lang=l;root.classList.remove('pt','en');root.classList.add(l);root.lang=l==='pt'?'pt-BR':'en';
+  $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===l)));
+  document.title=l==='pt'?'Bernardo Melo — Portfólio':'Bernardo Melo — Portfolio';
+  try{localStorage.setItem('bm-lang',l)}catch(e){}
+  onLang.forEach(f=>f());if(hasG)ScrollTrigger.refresh();queueBuild()};
+$$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
+setLang(lang);sdLoad(0);
+}
+</script>
 </body>
 </html>
